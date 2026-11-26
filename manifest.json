@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-11-18.1",
-  "publishedAt": "2026-11-18T22:42:04.487Z",
+  "contentVersion": "2026-11-26.1",
+  "publishedAt": "2026-11-26T10:15:26.291Z",
   "minAppVersion": "1.0.0",
   "file": "content.json",
-  "bytes": 1691717,
-  "sha256": "22a257acdf9c2ef98c9b0e16b4f8822ea8de89428e77df6bb0a59f3f2b5d9437"
+  "bytes": 1771963,
+  "sha256": "61665b05c89faf43bd8ba4c7defd36d23f35977a57e6b441258273ab3280094a"
 }

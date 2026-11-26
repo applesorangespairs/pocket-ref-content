@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-11-18.1",
-  "publishedAt": "2026-11-18T22:42:04.487Z",
+  "contentVersion": "2026-11-26.1",
+  "publishedAt": "2026-11-26T10:15:26.291Z",
   "minAppVersion": "1.0.0",
   "language": "en",
   "config": {
@@ -2314,7 +2314,7 @@
       "validFrom": "2026-01-01",
       "validUntil": null,
       "difficulty": 2,
-      "stem": "When the goal posts are padded, how far from the try line may the outer edge of the padding be?",
+      "stem": "When the goal posts are padded, how far from the post may the outer edge of the padding be?",
       "options": [
         {
           "id": "a",
@@ -2333,8 +2333,8 @@
           "text": "No more than 0.1 metres"
         }
       ],
-      "correctOptionId": "a",
-      "explanation": "The outside edge of any post padding must be within 0.3 metres of the try line.",
+      "correctOptionId": "c",
+      "explanation": "The outer edge of any post padding may be no more than 0.5 metres from the post.",
       "lawReference": {
         "source": "world-rugby",
         "clause": "1.7"
@@ -5605,7 +5605,14 @@
         "source": "world-rugby",
         "clause": "3.3"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "3.3"
+      }
     },
     {
       "id": "q_0119",
@@ -5651,7 +5658,14 @@
         "source": "world-rugby",
         "clause": "3.3"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "3.3"
+      }
     },
     {
       "id": "q_0120",
@@ -5697,7 +5711,14 @@
         "source": "world-rugby",
         "clause": "3.3"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "3.3"
+      }
     },
     {
       "id": "q_0121",
@@ -5973,7 +5994,14 @@
         "source": "world-rugby",
         "clause": "3.7"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "3.7"
+      }
     },
     {
       "id": "q_0127",
@@ -6019,7 +6047,14 @@
         "source": "world-rugby",
         "clause": "3.7"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "3.7"
+      }
     },
     {
       "id": "q_0128",
@@ -7006,7 +7041,7 @@
       "validFrom": "2026-01-01",
       "validUntil": null,
       "difficulty": 3,
-      "stem": "In a match with squads of 23, a prop goes off injured and the referee has to order uncontested scrums. Can the prop be replaced?",
+      "stem": "In an elite match, a prop goes off injured and the referee has to order uncontested scrums. Can the prop be replaced?",
       "options": [
         {
           "id": "a",
@@ -7026,7 +7061,7 @@
         }
       ],
       "correctOptionId": "b",
-      "explanation": "With squads of 23, a player whose departure causes uncontested scrums cannot be replaced.",
+      "explanation": "In elite rugby, or where the match organiser decides, a player whose departure causes uncontested scrums cannot be replaced.",
       "lawReference": {
         "source": "world-rugby",
         "clause": "3.17"
@@ -8018,7 +8053,7 @@
       "validFrom": "2026-01-01",
       "validUntil": null,
       "difficulty": 3,
-      "stem": "A temporary replacement is sent off. Leaving aside the front-row provisions, may the originally replaced player return?",
+      "stem": "A temporary replacement is sent off. May the originally replaced player return?",
       "options": [
         {
           "id": "a",
@@ -8026,7 +8061,7 @@
         },
         {
           "id": "b",
-          "text": "No, the replaced player may not return"
+          "text": "Only in the cases where a tactically replaced player may return"
         },
         {
           "id": "c",
@@ -8038,7 +8073,7 @@
         }
       ],
       "correctOptionId": "b",
-      "explanation": "If the temporary replacement is sent off, the original player cannot come back, except to keep scrums contested under the front-row provisions.",
+      "explanation": "If medically cleared, the original player counts as tactically replaced, so may come back only in the cases Law 3.33 allows.",
       "lawReference": {
         "source": "world-rugby",
         "clause": "3.30"
@@ -10527,7 +10562,14 @@
         "source": "world-rugby",
         "clause": "4.6"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "red",
+        "detail": "",
+        "clause": "4.6"
+      }
     },
     {
       "id": "q_0226",
@@ -10573,7 +10615,14 @@
         "source": "world-rugby",
         "clause": "4.6"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "red",
+        "detail": "",
+        "clause": "4.6"
+      }
     },
     {
       "id": "q_0227",
@@ -12045,7 +12094,14 @@
         "source": "world-rugby",
         "clause": "5.7b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "5.7b"
+      }
     },
     {
       "id": "q_0259",
@@ -12091,7 +12147,14 @@
         "source": "world-rugby",
         "clause": "5.7b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "5.7b"
+      }
     },
     {
       "id": "q_0260",
@@ -12137,7 +12200,14 @@
         "source": "world-rugby",
         "clause": "5.7c"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "Kicking team's throw",
+        "clause": "5.7c, 18.8c"
+      }
     },
     {
       "id": "q_0261",
@@ -12296,27 +12366,27 @@
       "validFrom": "2026-01-01",
       "validUntil": null,
       "difficulty": 2,
-      "stem": "Who must tell the referee that a team is declining a conversion?",
+      "stem": "A team wants to decline a conversion. What must it do?",
       "options": [
         {
           "id": "a",
-          "text": "The captain"
+          "text": "Tell the referee \"no kick\" after the try is awarded"
         },
         {
           "id": "b",
-          "text": "The usual goal kicker"
+          "text": "Kick the ball into touch from the conversion mark"
         },
         {
           "id": "c",
-          "text": "Any player in the team"
+          "text": "Tell the assistant referee before the try is awarded"
         },
         {
           "id": "d",
-          "text": "The try scorer"
+          "text": "Place the ball on the half-way line"
         }
       ],
-      "correctOptionId": "d",
-      "explanation": "The decision to decline is relayed to the referee by the player who scored the try.",
+      "correctOptionId": "a",
+      "explanation": "The decision to decline must be relayed to the referee by saying \"no kick\" once the try has been awarded.",
       "lawReference": {
         "source": "world-rugby",
         "clause": "5.8a"
@@ -12342,7 +12412,7 @@
       "validFrom": "2026-01-01",
       "validUntil": null,
       "difficulty": 2,
-      "stem": "What does the try scorer say to the referee to decline a conversion?",
+      "stem": "What must a team say to the referee to decline a conversion?",
       "options": [
         {
           "id": "a",
@@ -12459,7 +12529,14 @@
         "source": "world-rugby",
         "clause": "5.8b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "restart-kick",
+        "card": null,
+        "detail": "",
+        "clause": "5.8b"
+      }
     },
     {
       "id": "q_0268",
@@ -12505,7 +12582,14 @@
         "source": "world-rugby",
         "clause": "5.8b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "restart-kick",
+        "card": null,
+        "detail": "",
+        "clause": "5.8b"
+      }
     },
     {
       "id": "q_0269",
@@ -13446,7 +13530,7 @@
       "validFrom": "2026-01-01",
       "validUntil": null,
       "difficulty": 1,
-      "stem": "During a match, who is the sole judge of fact and of law?",
+      "stem": "During a match, who are the sole judges of fact and of law?",
       "options": [
         {
           "id": "a",
@@ -13462,11 +13546,11 @@
         },
         {
           "id": "d",
-          "text": "The referee and assistant referees together"
+          "text": "The referee and the other appointed match officials"
         }
       ],
-      "correctOptionId": "b",
-      "explanation": "Within the playing enclosure the referee is the sole judge of fact and of law.",
+      "correctOptionId": "d",
+      "explanation": "The referee and the other appointed match officials are the sole judges of fact and of law.",
       "lawReference": {
         "source": "world-rugby",
         "clause": "6.5a"
@@ -13977,7 +14061,14 @@
         "source": "world-rugby",
         "clause": "6.8d"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "red",
+        "detail": "",
+        "clause": "6.8d"
+      }
     },
     {
       "id": "q_0301",
@@ -14437,7 +14528,14 @@
         "source": "world-rugby",
         "clause": "6.10"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "6.10"
+      }
     },
     {
       "id": "q_0311",
@@ -14483,7 +14581,14 @@
         "source": "world-rugby",
         "clause": "6.10"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "Put-in to the team that last played the ball",
+        "clause": "6.10"
+      }
     },
     {
       "id": "q_0312",
@@ -14529,7 +14634,14 @@
         "source": "world-rugby",
         "clause": "6.10"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "Put-in to the team that last played the ball",
+        "clause": "6.10"
+      }
     },
     {
       "id": "q_0313",
@@ -16185,7 +16297,14 @@
         "source": "world-rugby",
         "clause": "6.28c"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "At the place where play would restart",
+        "clause": "6.28c"
+      }
     },
     {
       "id": "q_0349",
@@ -16298,11 +16417,11 @@
       "validFrom": "2026-01-01",
       "validUntil": null,
       "difficulty": 3,
-      "stem": "In a match with squads of 23, when may water carriers enter?",
+      "stem": "In an elite match, when may water carriers enter?",
       "options": [
         {
           "id": "a",
-          "text": "Only when a try is scored"
+          "text": "After a try, or for a lengthy stoppage such as an injury or TMO review"
         },
         {
           "id": "b",
@@ -16314,11 +16433,11 @@
         },
         {
           "id": "d",
-          "text": "At any injury stoppage"
+          "text": "Only at half-time"
         }
       ],
       "correctOptionId": "a",
-      "explanation": "With squads of 23, water carriers come on only when a try has been scored.",
+      "explanation": "In elite rugby, water carriers come on only after a try, or when play is stopped for a lengthy injury or TMO review.",
       "lawReference": {
         "source": "world-rugby",
         "clause": "6.29a"
@@ -16344,7 +16463,7 @@
       "validFrom": "2026-01-01",
       "validUntil": null,
       "difficulty": 3,
-      "stem": "In a match with squads of 23, a try is scored. Where does the scoring side take its water?",
+      "stem": "In an elite match, a try is scored. Where does the scoring side take its water?",
       "options": [
         {
           "id": "a",
@@ -16390,7 +16509,7 @@
       "validFrom": "2026-01-01",
       "validUntil": null,
       "difficulty": 3,
-      "stem": "In a match with squads of 23, a try is scored and water carriers come on. When must they leave?",
+      "stem": "In an elite match, a try is scored and water carriers come on. When must they leave?",
       "options": [
         {
           "id": "a",
@@ -16645,7 +16764,14 @@
         "source": "world-rugby",
         "clause": "6.29d"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "At the place where play would restart",
+        "clause": "6.29d"
+      }
     },
     {
       "id": "q_0359",
@@ -17243,7 +17369,14 @@
         "source": "world-rugby",
         "clause": "7.1a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "7.2a"
+      }
     },
     {
       "id": "q_0372",
@@ -17289,7 +17422,14 @@
         "source": "world-rugby",
         "clause": "7.1b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "7.2a"
+      }
     },
     {
       "id": "q_0373",
@@ -17427,7 +17567,14 @@
         "source": "world-rugby",
         "clause": "7.2a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "7.2a"
+      }
     },
     {
       "id": "q_0376",
@@ -17565,7 +17712,14 @@
         "source": "world-rugby",
         "clause": "7.2b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "",
+        "clause": "7.2b"
+      }
     },
     {
       "id": "q_0379",
@@ -17611,7 +17765,14 @@
         "source": "world-rugby",
         "clause": "7.2c"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "",
+        "clause": "7.2c"
+      }
     },
     {
       "id": "q_0380",
@@ -17841,7 +18002,14 @@
         "source": "world-rugby",
         "clause": "7.2d"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "At either offence's mark: Blue captain's choice",
+        "clause": "7.2d"
+      }
     },
     {
       "id": "q_0385",
@@ -17979,7 +18147,14 @@
         "source": "world-rugby",
         "clause": "7.3a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "Put-in to the team that last played the ball",
+        "clause": "6.10, 7.3a"
+      }
     },
     {
       "id": "q_0388",
@@ -18025,7 +18200,14 @@
         "source": "world-rugby",
         "clause": "7.3a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "Put-in to the kicking team, who last played it",
+        "clause": "6.10, 7.3a"
+      }
     },
     {
       "id": "q_0389",
@@ -18393,7 +18575,14 @@
         "source": "world-rugby",
         "clause": "7.3e"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "Or a scrum: non-throwing team's choice",
+        "clause": "7.3e, 18.4"
+      }
     },
     {
       "id": "q_0397",
@@ -18669,7 +18858,14 @@
         "source": "world-rugby",
         "clause": "7.1c"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "7.2a"
+      }
     },
     {
       "id": "q_0403",
@@ -18761,7 +18957,14 @@
         "source": "world-rugby",
         "clause": "7.3a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "6.10, 7.3a"
+      }
     },
     {
       "id": "q_0405",
@@ -19865,7 +20068,14 @@
         "source": "world-rugby",
         "clause": "8.3"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty-try",
+        "card": "yellow",
+        "detail": "Or a red card, at the referee's judgement",
+        "clause": "8.3"
+      }
     },
     {
       "id": "q_0429",
@@ -19911,7 +20121,14 @@
         "source": "world-rugby",
         "clause": "8.3"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty-try",
+        "card": "yellow",
+        "detail": "Or a red card, at the referee's judgement",
+        "clause": "8.3"
+      }
     },
     {
       "id": "q_0430",
@@ -21107,7 +21324,14 @@
         "source": "world-rugby",
         "clause": "8.15"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "kick-retaken",
+        "card": null,
+        "detail": "Defenders may not charge the retake",
+        "clause": "8.15"
+      }
     },
     {
       "id": "q_0456",
@@ -21199,7 +21423,14 @@
         "source": "world-rugby",
         "clause": "8.15"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "kick-retaken",
+        "card": null,
+        "detail": "Defenders may not charge the retake",
+        "clause": "8.14, 8.15"
+      }
     },
     {
       "id": "q_0458",
@@ -21567,7 +21798,14 @@
         "source": "world-rugby",
         "clause": "8.20"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "",
+        "clause": "8.20"
+      }
     },
     {
       "id": "q_0466",
@@ -21659,7 +21897,14 @@
         "source": "world-rugby",
         "clause": "8.21"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "",
+        "clause": "8.21"
+      }
     },
     {
       "id": "q_0468",
@@ -21843,7 +22088,14 @@
         "source": "world-rugby",
         "clause": "8.24"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "",
+        "clause": "8.24"
+      }
     },
     {
       "id": "q_0472",
@@ -21889,7 +22141,14 @@
         "source": "world-rugby",
         "clause": "8.25"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "10 metres in front of the original mark",
+        "clause": "8.25, 8.27"
+      }
     },
     {
       "id": "q_0473",
@@ -22027,7 +22286,14 @@
         "source": "world-rugby",
         "clause": "8.27"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "10 metres in front of the original mark",
+        "clause": "8.27"
+      }
     },
     {
       "id": "q_0476",
@@ -22119,7 +22385,14 @@
         "source": "world-rugby",
         "clause": "8.29"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "8.29"
+      }
     },
     {
       "id": "q_0478",
@@ -22211,7 +22484,14 @@
         "source": "world-rugby",
         "clause": "8.29"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "8.29"
+      }
     },
     {
       "id": "q_0480",
@@ -22441,7 +22721,14 @@
         "source": "world-rugby",
         "clause": "9.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "9.1"
+      }
     },
     {
       "id": "q_0485",
@@ -22487,7 +22774,14 @@
         "source": "world-rugby",
         "clause": "9.2"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "9.2"
+      }
     },
     {
       "id": "q_0486",
@@ -22533,7 +22827,14 @@
         "source": "world-rugby",
         "clause": "9.3"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "9.3"
+      }
     },
     {
       "id": "q_0487",
@@ -22625,7 +22926,14 @@
         "source": "world-rugby",
         "clause": "9.5"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "9.5"
+      }
     },
     {
       "id": "q_0489",
@@ -22671,7 +22979,14 @@
         "source": "world-rugby",
         "clause": "9.6"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "9.6"
+      }
     },
     {
       "id": "q_0490",
@@ -22717,7 +23032,14 @@
         "source": "world-rugby",
         "clause": "9.6"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "9.1, 9.6"
+      }
     },
     {
       "id": "q_0491",
@@ -22763,7 +23085,14 @@
         "source": "world-rugby",
         "clause": "9.7a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "9.7a"
+      }
     },
     {
       "id": "q_0492",
@@ -22809,7 +23138,14 @@
         "source": "world-rugby",
         "clause": "9.7b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "9.7b"
+      }
     },
     {
       "id": "q_0493",
@@ -22855,7 +23191,14 @@
         "source": "world-rugby",
         "clause": "9.7b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "On the 5-metre line, in line with the offence",
+        "clause": "9.7b, 20.1"
+      }
     },
     {
       "id": "q_0494",
@@ -22901,7 +23244,14 @@
         "source": "world-rugby",
         "clause": "9.7c"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "9.7c"
+      }
     },
     {
       "id": "q_0495",
@@ -22947,7 +23297,14 @@
         "source": "world-rugby",
         "clause": "9.7d"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "9.7d"
+      }
     },
     {
       "id": "q_0496",
@@ -22993,7 +23350,14 @@
         "source": "world-rugby",
         "clause": "9.7d"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "9.7d"
+      }
     },
     {
       "id": "q_0497",
@@ -23039,7 +23403,14 @@
         "source": "world-rugby",
         "clause": "9.8"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "9.8"
+      }
     },
     {
       "id": "q_0498",
@@ -23085,7 +23456,14 @@
         "source": "world-rugby",
         "clause": "9.9"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "9.9"
+      }
     },
     {
       "id": "q_0499",
@@ -23131,7 +23509,14 @@
         "source": "world-rugby",
         "clause": "9.10"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "General caution to the team",
+        "clause": "9.8, 9.10"
+      }
     },
     {
       "id": "q_0500",
@@ -23177,7 +23562,14 @@
         "source": "world-rugby",
         "clause": "9.10"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "yellow",
+        "detail": "",
+        "clause": "9.8, 9.10"
+      }
     },
     {
       "id": "q_0501",
@@ -23223,7 +23615,14 @@
         "source": "world-rugby",
         "clause": "9.11"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "9.11"
+      }
     },
     {
       "id": "q_0502",
@@ -23269,7 +23668,14 @@
         "source": "world-rugby",
         "clause": "9.11"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "9.11"
+      }
     },
     {
       "id": "q_0503",
@@ -23407,7 +23813,14 @@
         "source": "world-rugby",
         "clause": "9.12"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "9.12"
+      }
     },
     {
       "id": "q_0506",
@@ -23453,7 +23866,14 @@
         "source": "world-rugby",
         "clause": "9.13"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "9.13"
+      }
     },
     {
       "id": "q_0507",
@@ -23591,7 +24011,14 @@
         "source": "world-rugby",
         "clause": "9.16"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "9.16"
+      }
     },
     {
       "id": "q_0510",
@@ -23637,7 +24064,14 @@
         "source": "world-rugby",
         "clause": "9.17"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "9.17"
+      }
     },
     {
       "id": "q_0511",
@@ -23729,7 +24163,14 @@
         "source": "world-rugby",
         "clause": "9.18"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "9.18"
+      }
     },
     {
       "id": "q_0513",
@@ -23821,7 +24262,14 @@
         "source": "world-rugby",
         "clause": "9.21"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "9.21"
+      }
     },
     {
       "id": "q_0515",
@@ -23959,7 +24407,14 @@
         "source": "world-rugby",
         "clause": "9.23"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "9.23"
+      }
     },
     {
       "id": "q_0518",
@@ -24235,7 +24690,14 @@
         "source": "world-rugby",
         "clause": "9.26"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "9.26"
+      }
     },
     {
       "id": "q_0524",
@@ -24281,7 +24743,14 @@
         "source": "world-rugby",
         "clause": "9.13"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "9.13"
+      }
     },
     {
       "id": "q_0525",
@@ -24327,7 +24796,14 @@
         "source": "world-rugby",
         "clause": "9.13"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "9.13"
+      }
     },
     {
       "id": "q_0526",
@@ -24373,7 +24849,14 @@
         "source": "world-rugby",
         "clause": "9.13"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "9.13"
+      }
     },
     {
       "id": "q_0527",
@@ -24419,7 +24902,14 @@
         "source": "world-rugby",
         "clause": "9.20b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "9.20b"
+      }
     },
     {
       "id": "q_0528",
@@ -24511,7 +25001,14 @@
         "source": "world-rugby",
         "clause": "9.19a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "9.19a"
+      }
     },
     {
       "id": "q_0530",
@@ -24557,7 +25054,14 @@
         "source": "world-rugby",
         "clause": "9.19b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "9.19b"
+      }
     },
     {
       "id": "q_0531",
@@ -24603,7 +25107,14 @@
         "source": "world-rugby",
         "clause": "9.19c"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "9.19c"
+      }
     },
     {
       "id": "q_0532",
@@ -24649,7 +25160,14 @@
         "source": "world-rugby",
         "clause": "9.19d"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "9.19d"
+      }
     },
     {
       "id": "q_0533",
@@ -24741,7 +25259,14 @@
         "source": "world-rugby",
         "clause": "9.20a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "9.20a"
+      }
     },
     {
       "id": "q_0535",
@@ -24787,7 +25312,14 @@
         "source": "world-rugby",
         "clause": "9.20c"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "9.20c"
+      }
     },
     {
       "id": "q_0536",
@@ -24925,7 +25457,14 @@
         "source": "world-rugby",
         "clause": "9.20d"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "9.20d"
+      }
     },
     {
       "id": "q_0539",
@@ -24971,7 +25510,14 @@
         "source": "world-rugby",
         "clause": "9.20e"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "9.20e"
+      }
     },
     {
       "id": "q_0540",
@@ -25063,7 +25609,14 @@
         "source": "world-rugby",
         "clause": "9.25"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "Or where the ball lands: kicking team's choice",
+        "clause": "9.25"
+      }
     },
     {
       "id": "q_0542",
@@ -25109,7 +25662,14 @@
         "source": "world-rugby",
         "clause": "9.25"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "Or where the ball lands: kicking team's choice",
+        "clause": "9.25"
+      }
     },
     {
       "id": "q_0543",
@@ -25155,7 +25715,14 @@
         "source": "world-rugby",
         "clause": "9.25b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "Or where the ball lands: kicking team's choice",
+        "clause": "9.25"
+      }
     },
     {
       "id": "q_0544",
@@ -25201,7 +25768,14 @@
         "source": "world-rugby",
         "clause": "9.25b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "Or 15 m in where it landed: kicking team's choice",
+        "clause": "9.25"
+      }
     },
     {
       "id": "q_0545",
@@ -25247,7 +25821,14 @@
         "source": "world-rugby",
         "clause": "9.25c"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "Or 15 m in, where it went into touch: kicking team's choice",
+        "clause": "9.25"
+      }
     },
     {
       "id": "q_0546",
@@ -25293,7 +25874,14 @@
         "source": "world-rugby",
         "clause": "9.25d"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "Or 5 m out from the try line: kicking team's choice",
+        "clause": "9.25"
+      }
     },
     {
       "id": "q_0547",
@@ -25339,7 +25927,14 @@
         "source": "world-rugby",
         "clause": "9.25e"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "Or where the ball lands: kicking team's choice",
+        "clause": "9.25"
+      }
     },
     {
       "id": "q_0548",
@@ -25385,7 +25980,14 @@
         "source": "world-rugby",
         "clause": "9.27"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "9.27"
+      }
     },
     {
       "id": "q_0549",
@@ -25431,7 +26033,14 @@
         "source": "world-rugby",
         "clause": "9.28"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "9.28"
+      }
     },
     {
       "id": "q_0550",
@@ -25569,7 +26178,14 @@
         "source": "world-rugby",
         "clause": "9.29"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "red",
+        "detail": "",
+        "clause": "9.29, 9.30"
+      }
     },
     {
       "id": "q_0553",
@@ -25983,7 +26599,14 @@
         "source": "world-rugby",
         "clause": "10.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "10.1"
+      }
     },
     {
       "id": "q_0562",
@@ -26029,7 +26652,14 @@
         "source": "world-rugby",
         "clause": "10.1a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "Or a scrum: non-offending team's choice",
+        "clause": "10.4a"
+      }
     },
     {
       "id": "q_0563",
@@ -26075,7 +26705,14 @@
         "source": "world-rugby",
         "clause": "10.1b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "Or a scrum: non-offending team's choice",
+        "clause": "10.4a"
+      }
     },
     {
       "id": "q_0564",
@@ -26121,7 +26758,14 @@
         "source": "world-rugby",
         "clause": "10.1c"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "Or a scrum: non-offending team's choice",
+        "clause": "10.4a"
+      }
     },
     {
       "id": "q_0565",
@@ -26305,7 +26949,14 @@
         "source": "world-rugby",
         "clause": "10.3"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "",
+        "clause": "10.3, 11.6"
+      }
     },
     {
       "id": "q_0569",
@@ -26397,7 +27048,14 @@
         "source": "world-rugby",
         "clause": "10.4b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "Or a scrum: non-offending team's choice",
+        "clause": "10.4b"
+      }
     },
     {
       "id": "q_0571",
@@ -26443,7 +27101,14 @@
         "source": "world-rugby",
         "clause": "10.4"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "Or a scrum: non-offending team's choice",
+        "clause": "10.4"
+      }
     },
     {
       "id": "q_0572",
@@ -26489,7 +27154,14 @@
         "source": "world-rugby",
         "clause": "10.4"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "Where the offending team last played the ball",
+        "clause": "10.4"
+      }
     },
     {
       "id": "q_0573",
@@ -26673,7 +27345,14 @@
         "source": "world-rugby",
         "clause": "10.4c"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "Or a scrum: non-offending team's choice",
+        "clause": "10.4c"
+      }
     },
     {
       "id": "q_0577",
@@ -26740,7 +27419,7 @@
       "validFrom": "2026-01-01",
       "validUntil": null,
       "difficulty": 3,
-      "stem": "A kick is touched in flight by an opponent, but not charged down, before it lands. Does the 10-metre law still apply to the kicker's offside team-mates?",
+      "stem": "A long kick is touched by an opponent jumping to catch it, well away from the kicker. Does the 10-metre law still apply to the kicker's offside team-mates?",
       "options": [
         {
           "id": "a",
@@ -26760,7 +27439,7 @@
         }
       ],
       "correctOptionId": "a",
-      "explanation": "The 10-metre law still applies when the ball touches or is played by an opponent. Only a charge down removes it.",
+      "explanation": "The 10-metre law still applies when an opponent touches or plays the ball. Only a charge down, or a touch in an attempt to charge the kick down, removes it.",
       "lawReference": {
         "source": "world-rugby",
         "clause": "10.4c"
@@ -26995,7 +27674,14 @@
         "source": "world-rugby",
         "clause": "10.5"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "",
+        "clause": "10.5"
+      }
     },
     {
       "id": "q_0584",
@@ -27041,7 +27727,14 @@
         "source": "world-rugby",
         "clause": "10.5"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "10.5"
+      }
     },
     {
       "id": "q_0585",
@@ -27087,7 +27780,14 @@
         "source": "world-rugby",
         "clause": "10.5"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "",
+        "clause": "10.5"
+      }
     },
     {
       "id": "q_0586",
@@ -27777,7 +28477,14 @@
         "source": "world-rugby",
         "clause": "10.11a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "10.11a"
+      }
     },
     {
       "id": "q_0601",
@@ -27823,7 +28530,14 @@
         "source": "world-rugby",
         "clause": "10.11b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "10.11b"
+      }
     },
     {
       "id": "q_0602",
@@ -27869,7 +28583,14 @@
         "source": "world-rugby",
         "clause": "10.11c"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "10.11c"
+      }
     },
     {
       "id": "q_0603",
@@ -28007,7 +28728,14 @@
         "source": "world-rugby",
         "clause": "11"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "",
+        "clause": "11.1"
+      }
     },
     {
       "id": "q_0606",
@@ -28053,7 +28781,14 @@
         "source": "world-rugby",
         "clause": "11"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "11"
+      }
     },
     {
       "id": "q_0607",
@@ -28099,7 +28834,14 @@
         "source": "world-rugby",
         "clause": "11"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "11"
+      }
     },
     {
       "id": "q_0608",
@@ -28145,7 +28887,14 @@
         "source": "world-rugby",
         "clause": "11"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "",
+        "clause": "11.1"
+      }
     },
     {
       "id": "q_0609",
@@ -28191,7 +28940,14 @@
         "source": "world-rugby",
         "clause": "11"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "",
+        "clause": "11.1"
+      }
     },
     {
       "id": "q_0610",
@@ -28237,7 +28993,14 @@
         "source": "world-rugby",
         "clause": "11"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "",
+        "clause": "11.1"
+      }
     },
     {
       "id": "q_0611",
@@ -28283,7 +29046,14 @@
         "source": "world-rugby",
         "clause": "11"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "11"
+      }
     },
     {
       "id": "q_0612",
@@ -28329,7 +29099,14 @@
         "source": "world-rugby",
         "clause": "11"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "",
+        "clause": "11.1"
+      }
     },
     {
       "id": "q_0613",
@@ -28421,7 +29198,14 @@
         "source": "world-rugby",
         "clause": "11.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "try-line-drop-out",
+        "card": null,
+        "detail": "",
+        "clause": "11.1, 12.12c"
+      }
     },
     {
       "id": "q_0615",
@@ -28467,7 +29251,14 @@
         "source": "world-rugby",
         "clause": "11.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "",
+        "clause": "11.1"
+      }
     },
     {
       "id": "q_0616",
@@ -28513,7 +29304,14 @@
         "source": "world-rugby",
         "clause": "11.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "Or a lineout or quick throw: non-offending team's choice",
+        "clause": "11.1"
+      }
     },
     {
       "id": "q_0617",
@@ -28559,7 +29357,14 @@
         "source": "world-rugby",
         "clause": "11.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "Or a lineout or quick throw: non-offending team's choice",
+        "clause": "11.1"
+      }
     },
     {
       "id": "q_0618",
@@ -28605,7 +29410,14 @@
         "source": "world-rugby",
         "clause": "11.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "Or a lineout or quick throw: non-offending team's choice",
+        "clause": "11.1"
+      }
     },
     {
       "id": "q_0619",
@@ -28651,7 +29463,14 @@
         "source": "world-rugby",
         "clause": "11.2"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "",
+        "clause": "11.2"
+      }
     },
     {
       "id": "q_0620",
@@ -28697,7 +29516,14 @@
         "source": "world-rugby",
         "clause": "11.2"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "",
+        "clause": "11.2"
+      }
     },
     {
       "id": "q_0621",
@@ -28743,7 +29569,14 @@
         "source": "world-rugby",
         "clause": "11.3"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "11.3"
+      }
     },
     {
       "id": "q_0622",
@@ -28789,7 +29622,14 @@
         "source": "world-rugby",
         "clause": "11.3"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "11.3"
+      }
     },
     {
       "id": "q_0623",
@@ -28881,7 +29721,14 @@
         "source": "world-rugby",
         "clause": "11.4"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "",
+        "clause": "11.4"
+      }
     },
     {
       "id": "q_0625",
@@ -28973,7 +29820,14 @@
         "source": "world-rugby",
         "clause": "11.4"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "11.3, 11.4"
+      }
     },
     {
       "id": "q_0627",
@@ -29019,7 +29873,14 @@
         "source": "world-rugby",
         "clause": "11.5a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "11.5a"
+      }
     },
     {
       "id": "q_0628",
@@ -29249,7 +30110,14 @@
         "source": "world-rugby",
         "clause": "11.5b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "11.5b"
+      }
     },
     {
       "id": "q_0633",
@@ -29295,7 +30163,14 @@
         "source": "world-rugby",
         "clause": "11.5b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "11.5b"
+      }
     },
     {
       "id": "q_0634",
@@ -29387,7 +30262,14 @@
         "source": "world-rugby",
         "clause": "11"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "11"
+      }
     },
     {
       "id": "q_0636",
@@ -29433,7 +30315,14 @@
         "source": "world-rugby",
         "clause": "11.6"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "",
+        "clause": "11.6"
+      }
     },
     {
       "id": "q_0637",
@@ -29571,7 +30460,14 @@
         "source": "world-rugby",
         "clause": "11.6"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "",
+        "clause": "11.6"
+      }
     },
     {
       "id": "q_0640",
@@ -29617,7 +30513,14 @@
         "source": "world-rugby",
         "clause": "11.7"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "11.7"
+      }
     },
     {
       "id": "q_0641",
@@ -29663,7 +30566,14 @@
         "source": "world-rugby",
         "clause": "11.7"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "11.7"
+      }
     },
     {
       "id": "q_0642",
@@ -29847,7 +30757,14 @@
         "source": "world-rugby",
         "clause": "11"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "",
+        "clause": "11.6"
+      }
     },
     {
       "id": "q_0646",
@@ -29893,7 +30810,14 @@
         "source": "world-rugby",
         "clause": "11.3"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "11.3"
+      }
     },
     {
       "id": "q_0647",
@@ -30031,7 +30955,14 @@
         "source": "world-rugby",
         "clause": "12.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "kick-retaken",
+        "card": null,
+        "detail": "Or a scrum: non-kicking team's choice",
+        "clause": "12.1"
+      }
     },
     {
       "id": "q_0650",
@@ -30123,7 +31054,14 @@
         "source": "world-rugby",
         "clause": "12.2"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "kick-retaken",
+        "card": null,
+        "detail": "Or a scrum: non-kicking team's choice",
+        "clause": "12.2"
+      }
     },
     {
       "id": "q_0652",
@@ -30236,32 +31174,39 @@
       "validFrom": "2026-01-01",
       "validUntil": null,
       "difficulty": 2,
-      "stem": "A team-mate of the kicker is in front of the ball when the kick-off is taken. What is the sanction?",
+      "stem": "A team-mate of the kicker is in front of the ball when the kick-off is taken. What may the non-kicking team choose?",
       "options": [
         {
           "id": "a",
-          "text": "Scrum"
+          "text": "To have the kick retaken, or a scrum"
         },
         {
           "id": "b",
-          "text": "Penalty"
+          "text": "A penalty at the centre"
         },
         {
           "id": "c",
-          "text": "Free-kick"
+          "text": "A free-kick at the centre"
         },
         {
           "id": "d",
-          "text": "The kick is retaken"
+          "text": "A lineout on the half-way line"
         }
       ],
       "correctOptionId": "a",
-      "explanation": "Team-mates in front of the ball at a kick-off are sanctioned with a scrum.",
+      "explanation": "Team-mates in front of the ball at a kick-off give the non-kicking team the option of a retake or a scrum.",
       "lawReference": {
         "source": "world-rugby",
         "clause": "12.5a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "kick-retaken",
+        "card": null,
+        "detail": "Or a scrum: non-kicking team's choice",
+        "clause": "12.5a"
+      }
     },
     {
       "id": "q_0655",
@@ -30353,7 +31298,14 @@
         "source": "world-rugby",
         "clause": "12.5b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "kick-retaken",
+        "card": null,
+        "detail": "",
+        "clause": "12.5b"
+      }
     },
     {
       "id": "q_0657",
@@ -30445,7 +31397,14 @@
         "source": "world-rugby",
         "clause": "12.6"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "kick-retaken",
+        "card": null,
+        "detail": "Or a scrum: non-kicking team's choice",
+        "clause": "12.6"
+      }
     },
     {
       "id": "q_0659",
@@ -30491,7 +31450,14 @@
         "source": "world-rugby",
         "clause": "12.6"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "kick-retaken",
+        "card": null,
+        "detail": "Or a scrum: non-kicking team's choice",
+        "clause": "12.6"
+      }
     },
     {
       "id": "q_0660",
@@ -30537,7 +31503,14 @@
         "source": "world-rugby",
         "clause": "12.7"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "12.7"
+      }
     },
     {
       "id": "q_0661",
@@ -30583,7 +31556,14 @@
         "source": "world-rugby",
         "clause": "12.7"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "12.7"
+      }
     },
     {
       "id": "q_0662",
@@ -30629,7 +31609,14 @@
         "source": "world-rugby",
         "clause": "12.8"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "kick-retaken",
+        "card": null,
+        "detail": "Or scrum, lineout or quick throw: non-kicking team's choice",
+        "clause": "12.8"
+      }
     },
     {
       "id": "q_0663",
@@ -30675,7 +31662,14 @@
         "source": "world-rugby",
         "clause": "12.8"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "kick-retaken",
+        "card": null,
+        "detail": "Or scrum, lineout or quick throw: non-kicking team's choice",
+        "clause": "12.8"
+      }
     },
     {
       "id": "q_0664",
@@ -30721,7 +31715,14 @@
         "source": "world-rugby",
         "clause": "12.8"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "",
+        "clause": "18.8a"
+      }
     },
     {
       "id": "q_0665",
@@ -30767,7 +31768,14 @@
         "source": "world-rugby",
         "clause": "12.9"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "kick-retaken",
+        "card": null,
+        "detail": "Or a scrum: non-kicking team's choice",
+        "clause": "12.9"
+      }
     },
     {
       "id": "q_0666",
@@ -30813,7 +31821,14 @@
         "source": "world-rugby",
         "clause": "12.9"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "kick-retaken",
+        "card": null,
+        "detail": "Or a scrum: non-kicking team's choice",
+        "clause": "12.9"
+      }
     },
     {
       "id": "q_0667",
@@ -30859,7 +31874,14 @@
         "source": "world-rugby",
         "clause": "12.9"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "kick-retaken",
+        "card": null,
+        "detail": "Or a scrum: non-kicking team's choice",
+        "clause": "12.9"
+      }
     },
     {
       "id": "q_0668",
@@ -30905,7 +31927,14 @@
         "source": "world-rugby",
         "clause": "12.10"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "5 metres out, non-kicking team's put-in",
+        "clause": "12.10"
+      }
     },
     {
       "id": "q_0669",
@@ -31135,7 +32164,14 @@
         "source": "world-rugby",
         "clause": "12.4"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "kick-retaken",
+        "card": null,
+        "detail": "Or a scrum: non-kicking team's choice",
+        "clause": "12.4"
+      }
     },
     {
       "id": "q_0674",
@@ -31181,7 +32217,14 @@
         "source": "world-rugby",
         "clause": "12.11"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "22-drop-out",
+        "card": null,
+        "detail": "",
+        "clause": "12.11a"
+      }
     },
     {
       "id": "q_0675",
@@ -31227,7 +32270,14 @@
         "source": "world-rugby",
         "clause": "12.11"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "22-drop-out",
+        "card": null,
+        "detail": "",
+        "clause": "12.11a"
+      }
     },
     {
       "id": "q_0676",
@@ -31273,7 +32323,14 @@
         "source": "world-rugby",
         "clause": "12.11"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "22-drop-out",
+        "card": null,
+        "detail": "",
+        "clause": "12.11a"
+      }
     },
     {
       "id": "q_0677",
@@ -31411,7 +32468,14 @@
         "source": "world-rugby",
         "clause": "12.12a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "try-line-drop-out",
+        "card": null,
+        "detail": "",
+        "clause": "12.12a"
+      }
     },
     {
       "id": "q_0680",
@@ -31457,7 +32521,14 @@
         "source": "world-rugby",
         "clause": "12.12a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "try-line-drop-out",
+        "card": null,
+        "detail": "",
+        "clause": "12.12a"
+      }
     },
     {
       "id": "q_0681",
@@ -31501,9 +32572,16 @@
       "explanation": "An attacking kick in open play that the defenders ground or make dead in in-goal leads to a try line drop-out.",
       "lawReference": {
         "source": "world-rugby",
-        "clause": "12.12b"
+        "clause": "12.12a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "try-line-drop-out",
+        "card": null,
+        "detail": "",
+        "clause": "12.12a"
+      }
     },
     {
       "id": "q_0682",
@@ -31524,7 +32602,7 @@
       "validFrom": "2026-01-01",
       "validUntil": null,
       "difficulty": 3,
-      "stem": "Which attacking kick, when grounded in in-goal by a defender, leads to a try line drop-out?",
+      "stem": "Which attacking kick, when a defender grounds it at once in in-goal, leads to a try line drop-out?",
       "options": [
         {
           "id": "a",
@@ -31547,9 +32625,16 @@
       "explanation": "Kick-offs, restart kicks, drop-outs, dropped goal attempts and penalty attempts are excluded. A punt in open play is not.",
       "lawReference": {
         "source": "world-rugby",
-        "clause": "12.12b"
+        "clause": "12.12a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "try-line-drop-out",
+        "card": null,
+        "detail": "",
+        "clause": "12.12a"
+      }
     },
     {
       "id": "q_0683",
@@ -31595,7 +32680,14 @@
         "source": "world-rugby",
         "clause": "12.12c"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "try-line-drop-out",
+        "card": null,
+        "detail": "",
+        "clause": "12.12c"
+      }
     },
     {
       "id": "q_0684",
@@ -31825,7 +32917,14 @@
         "source": "world-rugby",
         "clause": "12.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "kick-retaken",
+        "card": null,
+        "detail": "Or a scrum: non-kicking team's choice",
+        "clause": "12.1"
+      }
     },
     {
       "id": "q_0689",
@@ -31871,7 +32970,14 @@
         "source": "world-rugby",
         "clause": "12.13a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "",
+        "clause": "12.13a"
+      }
     },
     {
       "id": "q_0690",
@@ -31917,7 +33023,14 @@
         "source": "world-rugby",
         "clause": "12.13b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "12.13b"
+      }
     },
     {
       "id": "q_0691",
@@ -31963,7 +33076,14 @@
         "source": "world-rugby",
         "clause": "12.13c"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "kick-retaken",
+        "card": null,
+        "detail": "Or a scrum: non-kicking team's choice",
+        "clause": "12.13c"
+      }
     },
     {
       "id": "q_0692",
@@ -32009,7 +33129,14 @@
         "source": "world-rugby",
         "clause": "12.13d"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "kick-retaken",
+        "card": null,
+        "detail": "Or scrum, lineout or quick throw: opposing team's choice",
+        "clause": "12.13d"
+      }
     },
     {
       "id": "q_0693",
@@ -32055,7 +33182,14 @@
         "source": "world-rugby",
         "clause": "12.14"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "12.14"
+      }
     },
     {
       "id": "q_0694",
@@ -32101,7 +33235,14 @@
         "source": "world-rugby",
         "clause": "12.15"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "12.15"
+      }
     },
     {
       "id": "q_0695",
@@ -32193,7 +33334,14 @@
         "source": "world-rugby",
         "clause": "12.16"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "12.16"
+      }
     },
     {
       "id": "q_0697",
@@ -32239,7 +33387,14 @@
         "source": "world-rugby",
         "clause": "12.17"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "Advantage to the non-kicking team",
+        "clause": "12.17"
+      }
     },
     {
       "id": "q_0698",
@@ -32285,7 +33440,14 @@
         "source": "world-rugby",
         "clause": "12.18"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "kick-retaken",
+        "card": null,
+        "detail": "Or a scrum: non-kicking team's choice",
+        "clause": "12.18"
+      }
     },
     {
       "id": "q_0699",
@@ -32423,7 +33585,14 @@
         "source": "world-rugby",
         "clause": "12.19"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "",
+        "clause": "12.19"
+      }
     },
     {
       "id": "q_0702",
@@ -32883,7 +34052,14 @@
         "source": "world-rugby",
         "clause": "13.1a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "13.1a"
+      }
     },
     {
       "id": "q_0712",
@@ -32929,7 +34105,14 @@
         "source": "world-rugby",
         "clause": "13.1b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "13.1b"
+      }
     },
     {
       "id": "q_0713",
@@ -32975,7 +34158,14 @@
         "source": "world-rugby",
         "clause": "13.1b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "13.1b"
+      }
     },
     {
       "id": "q_0714",
@@ -33113,7 +34303,14 @@
         "source": "world-rugby",
         "clause": "13.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "13.1"
+      }
     },
     {
       "id": "q_0717",
@@ -33159,7 +34356,14 @@
         "source": "world-rugby",
         "clause": "13.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "13.1"
+      }
     },
     {
       "id": "q_0718",
@@ -33343,7 +34547,14 @@
         "source": "world-rugby",
         "clause": "13.2"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "13.2"
+      }
     },
     {
       "id": "q_0722",
@@ -33435,7 +34646,14 @@
         "source": "world-rugby",
         "clause": "13.2"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "13.2"
+      }
     },
     {
       "id": "q_0724",
@@ -33481,7 +34699,14 @@
         "source": "world-rugby",
         "clause": "13.2"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "13.2"
+      }
     },
     {
       "id": "q_0725",
@@ -33711,7 +34936,14 @@
         "source": "world-rugby",
         "clause": "13.3b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "13.3b"
+      }
     },
     {
       "id": "q_0730",
@@ -33757,7 +34989,14 @@
         "source": "world-rugby",
         "clause": "13.3b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "13.3b"
+      }
     },
     {
       "id": "q_0731",
@@ -33803,7 +35042,14 @@
         "source": "world-rugby",
         "clause": "13.3c"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "13.3c"
+      }
     },
     {
       "id": "q_0732",
@@ -33895,7 +35141,14 @@
         "source": "world-rugby",
         "clause": "13.3"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "13.3b"
+      }
     },
     {
       "id": "q_0734",
@@ -33941,7 +35194,14 @@
         "source": "world-rugby",
         "clause": "13.4"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "13.4"
+      }
     },
     {
       "id": "q_0735",
@@ -33987,7 +35247,14 @@
         "source": "world-rugby",
         "clause": "13.4"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "13.4"
+      }
     },
     {
       "id": "q_0736",
@@ -34125,7 +35392,14 @@
         "source": "world-rugby",
         "clause": "13.4"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "13.4"
+      }
     },
     {
       "id": "q_0739",
@@ -34217,7 +35491,14 @@
         "source": "world-rugby",
         "clause": "13.3"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "13.3b"
+      }
     },
     {
       "id": "q_0741",
@@ -34309,7 +35590,14 @@
         "source": "world-rugby",
         "clause": "13.1c"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "13.1c"
+      }
     },
     {
       "id": "q_0743",
@@ -34355,7 +35643,14 @@
         "source": "world-rugby",
         "clause": "13.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "13.1"
+      }
     },
     {
       "id": "q_0744",
@@ -34493,7 +35788,14 @@
         "source": "world-rugby",
         "clause": "13.3a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "13.3a"
+      }
     },
     {
       "id": "q_0747",
@@ -35641,7 +36943,7 @@
       "explanation": "Tacklers must immediately release the ball and the ball-carrier after both players go to ground.",
       "lawReference": {
         "source": "world-rugby",
-        "clause": "14.5a"
+        "clause": "14.5b"
       },
       "aiGenerated": true
     },
@@ -35687,7 +36989,7 @@
       "explanation": "Release must be immediate after both players go to ground.",
       "lawReference": {
         "source": "world-rugby",
-        "clause": "14.5a"
+        "clause": "14.5b"
       },
       "aiGenerated": true
     },
@@ -35733,9 +37035,16 @@
       "explanation": "Once both players are on the ground the tackler must release the ball and the ball-carrier immediately.",
       "lawReference": {
         "source": "world-rugby",
-        "clause": "14.5a"
+        "clause": "14.5b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "14.5b"
+      }
     },
     {
       "id": "q_0774",
@@ -35779,7 +37088,7 @@
       "explanation": "Tacklers must immediately move away from the tackled player and from the ball, or get up.",
       "lawReference": {
         "source": "world-rugby",
-        "clause": "14.5b"
+        "clause": "14.5c"
       },
       "aiGenerated": true
     },
@@ -35825,9 +37134,16 @@
       "explanation": "Releasing is not enough. The tackler must also move away from the tackled player and the ball at once, or get up.",
       "lawReference": {
         "source": "world-rugby",
-        "clause": "14.5b"
+        "clause": "14.5c"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "14.5c"
+      }
     },
     {
       "id": "q_0776",
@@ -35871,7 +37187,7 @@
       "explanation": "A tackler must be on their feet before attempting to play the ball.",
       "lawReference": {
         "source": "world-rugby",
-        "clause": "14.5c"
+        "clause": "14.5d"
       },
       "aiGenerated": true
     },
@@ -35917,9 +37233,16 @@
       "explanation": "A tackler must be on their feet before attempting to play the ball, and a kneeling player is off their feet.",
       "lawReference": {
         "source": "world-rugby",
-        "clause": "14.5c"
+        "clause": "14.5d"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "14.5d"
+      }
     },
     {
       "id": "q_0778",
@@ -35963,9 +37286,16 @@
       "explanation": "Tacklers must allow the tackled player to release or play the ball.",
       "lawReference": {
         "source": "world-rugby",
-        "clause": "14.5d"
+        "clause": "14.5e"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "14.5e"
+      }
     },
     {
       "id": "q_0779",
@@ -36009,9 +37339,16 @@
       "explanation": "Tacklers must allow the tackled player to move away from the ball.",
       "lawReference": {
         "source": "world-rugby",
-        "clause": "14.5e"
+        "clause": "14.5f"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "14.5f"
+      }
     },
     {
       "id": "q_0780",
@@ -36057,7 +37394,14 @@
         "source": "world-rugby",
         "clause": "14.5"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "14.5b"
+      }
     },
     {
       "id": "q_0781",
@@ -36241,7 +37585,14 @@
         "source": "world-rugby",
         "clause": "14.6"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "14.6"
+      }
     },
     {
       "id": "q_0785",
@@ -36425,7 +37776,14 @@
         "source": "world-rugby",
         "clause": "14.7a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "14.7a"
+      }
     },
     {
       "id": "q_0789",
@@ -36563,7 +37921,14 @@
         "source": "world-rugby",
         "clause": "14.7a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "14.7a"
+      }
     },
     {
       "id": "q_0792",
@@ -36655,7 +38020,14 @@
         "source": "world-rugby",
         "clause": "14.7c"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "14.7c"
+      }
     },
     {
       "id": "q_0794",
@@ -36747,7 +38119,14 @@
         "source": "world-rugby",
         "clause": "14.7"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "14.7a"
+      }
     },
     {
       "id": "q_0796",
@@ -36839,7 +38218,14 @@
         "source": "world-rugby",
         "clause": "14.8a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "14.8a"
+      }
     },
     {
       "id": "q_0798",
@@ -36977,7 +38363,14 @@
         "source": "world-rugby",
         "clause": "14.8c"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "14.8c"
+      }
     },
     {
       "id": "q_0801",
@@ -37023,7 +38416,14 @@
         "source": "world-rugby",
         "clause": "14.8d"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "14.8d"
+      }
     },
     {
       "id": "q_0802",
@@ -37069,7 +38469,14 @@
         "source": "world-rugby",
         "clause": "14.8d"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "14.8d"
+      }
     },
     {
       "id": "q_0803",
@@ -37115,7 +38522,14 @@
         "source": "world-rugby",
         "clause": "14.8e"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "14.8e"
+      }
     },
     {
       "id": "q_0804",
@@ -37253,7 +38667,14 @@
         "source": "world-rugby",
         "clause": "14.8"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "14.8b"
+      }
     },
     {
       "id": "q_0807",
@@ -37391,7 +38812,14 @@
         "source": "world-rugby",
         "clause": "14.9b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "14.9b"
+      }
     },
     {
       "id": "q_0810",
@@ -37529,7 +38957,14 @@
         "source": "world-rugby",
         "clause": "14.9"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "14.9a"
+      }
     },
     {
       "id": "q_0813",
@@ -38035,7 +39470,14 @@
         "source": "world-rugby",
         "clause": "14.11d"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "",
+        "clause": "14.11d"
+      }
     },
     {
       "id": "q_0824",
@@ -38081,7 +39523,14 @@
         "source": "world-rugby",
         "clause": "14.11d"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "Put-in to the team last moving forward",
+        "clause": "14.11d"
+      }
     },
     {
       "id": "q_0825",
@@ -38102,32 +39551,39 @@
       "validFrom": "2026-01-01",
       "validUntil": null,
       "difficulty": 3,
-      "stem": "The ball is unplayable at a tackle, a scrum is ordered, and neither team was moving forward. Which team throws in?",
+      "stem": "The ball is unplayable at a tackle and the referee orders a scrum. Where is the scrum formed?",
       "options": [
         {
           "id": "a",
-          "text": "The defending team"
+          "text": "At the point closest to the tackle"
         },
         {
           "id": "b",
-          "text": "The team that was in possession"
+          "text": "On the 15-metre line, level with the tackle"
         },
         {
           "id": "c",
-          "text": "The team that made the tackle"
+          "text": "Where the tackle began"
         },
         {
           "id": "d",
-          "text": "The attacking team"
+          "text": "Five metres from the nearest try line"
         }
       ],
-      "correctOptionId": "d",
-      "explanation": "If no team was moving forward, the attacking team throws in. That is the team playing in the opposition's half.",
+      "correctOptionId": "a",
+      "explanation": "The scrum is formed at the point closest to the tackle, and the team last moving forward before the stoppage throws in.",
       "lawReference": {
         "source": "world-rugby",
-        "clause": "14.11d"
+        "clause": "19.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "Put-in to the team last moving forward",
+        "clause": "14.11d, 19.1"
+      }
     },
     {
       "id": "q_0826",
@@ -38633,7 +40089,14 @@
         "source": "world-rugby",
         "clause": "15.3"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "15.3"
+      }
     },
     {
       "id": "q_0837",
@@ -39001,7 +40464,14 @@
         "source": "world-rugby",
         "clause": "15.5"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "15.5"
+      }
     },
     {
       "id": "q_0845",
@@ -39047,7 +40517,14 @@
         "source": "world-rugby",
         "clause": "15.5"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "15.5"
+      }
     },
     {
       "id": "q_0846",
@@ -39139,7 +40616,14 @@
         "source": "world-rugby",
         "clause": "15.6"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "15.6"
+      }
     },
     {
       "id": "q_0848",
@@ -39277,7 +40761,14 @@
         "source": "world-rugby",
         "clause": "15.7"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "15.7, 9.20a"
+      }
     },
     {
       "id": "q_0851",
@@ -39369,7 +40860,14 @@
         "source": "world-rugby",
         "clause": "15.8"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "15.8"
+      }
     },
     {
       "id": "q_0853",
@@ -39691,7 +41189,14 @@
         "source": "world-rugby",
         "clause": "15.11"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "15.11"
+      }
     },
     {
       "id": "q_0860",
@@ -39737,7 +41242,14 @@
         "source": "world-rugby",
         "clause": "15.11"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "15.11"
+      }
     },
     {
       "id": "q_0861",
@@ -39967,7 +41479,14 @@
         "source": "world-rugby",
         "clause": "15.15"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "15.15"
+      }
     },
     {
       "id": "q_0866",
@@ -40013,7 +41532,14 @@
         "source": "world-rugby",
         "clause": "15.16a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "15.16a"
+      }
     },
     {
       "id": "q_0867",
@@ -40059,7 +41585,14 @@
         "source": "world-rugby",
         "clause": "15.16b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "15.16b"
+      }
     },
     {
       "id": "q_0868",
@@ -40105,7 +41638,14 @@
         "source": "world-rugby",
         "clause": "15.16b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "15.16b"
+      }
     },
     {
       "id": "q_0869",
@@ -40151,7 +41691,14 @@
         "source": "world-rugby",
         "clause": "15.16c"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "15.16c"
+      }
     },
     {
       "id": "q_0870",
@@ -40197,7 +41744,14 @@
         "source": "world-rugby",
         "clause": "15.16d"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "15.16d"
+      }
     },
     {
       "id": "q_0871",
@@ -40243,7 +41797,14 @@
         "source": "world-rugby",
         "clause": "15.16e"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "15.16e"
+      }
     },
     {
       "id": "q_0872",
@@ -40289,7 +41850,14 @@
         "source": "world-rugby",
         "clause": "15.16e"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "15.16e"
+      }
     },
     {
       "id": "q_0873",
@@ -40335,7 +41903,14 @@
         "source": "world-rugby",
         "clause": "15.16f"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "15.16f"
+      }
     },
     {
       "id": "q_0874",
@@ -40381,7 +41956,14 @@
         "source": "world-rugby",
         "clause": "15.16g"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "15.16g"
+      }
     },
     {
       "id": "q_0875",
@@ -40427,7 +42009,14 @@
         "source": "world-rugby",
         "clause": "15.16"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "15.16f"
+      }
     },
     {
       "id": "q_0876",
@@ -40473,7 +42062,14 @@
         "source": "world-rugby",
         "clause": "15.16"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "15.16e"
+      }
     },
     {
       "id": "q_0877",
@@ -40611,7 +42207,14 @@
         "source": "world-rugby",
         "clause": "15.17"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "",
+        "clause": "15.17"
+      }
     },
     {
       "id": "q_0880",
@@ -40657,7 +42260,14 @@
         "source": "world-rugby",
         "clause": "15.18"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "15.18"
+      }
     },
     {
       "id": "q_0881",
@@ -40749,7 +42359,14 @@
         "source": "world-rugby",
         "clause": "15.19"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "15.19"
+      }
     },
     {
       "id": "q_0883",
@@ -40795,7 +42412,14 @@
         "source": "world-rugby",
         "clause": "15.19"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "15.19"
+      }
     },
     {
       "id": "q_0884",
@@ -40887,7 +42511,14 @@
         "source": "world-rugby",
         "clause": "15.20"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "Put-in to the team last moving forward",
+        "clause": "15.20"
+      }
     },
     {
       "id": "q_0886",
@@ -40933,7 +42564,14 @@
         "source": "world-rugby",
         "clause": "15.20"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "Put-in to the team last moving forward",
+        "clause": "15.20"
+      }
     },
     {
       "id": "q_0887",
@@ -41439,7 +43077,14 @@
         "source": "world-rugby",
         "clause": "16.2"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "16.2"
+      }
     },
     {
       "id": "q_0898",
@@ -41715,7 +43360,14 @@
         "source": "world-rugby",
         "clause": "16.5"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "16.5"
+      }
     },
     {
       "id": "q_0904",
@@ -41945,7 +43597,14 @@
         "source": "world-rugby",
         "clause": "16.7b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "16.7b"
+      }
     },
     {
       "id": "q_0909",
@@ -41991,7 +43650,14 @@
         "source": "world-rugby",
         "clause": "16.7c"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "16.7c"
+      }
     },
     {
       "id": "q_0910",
@@ -42037,7 +43703,14 @@
         "source": "world-rugby",
         "clause": "16.7"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "16.7c"
+      }
     },
     {
       "id": "q_0911",
@@ -42129,7 +43802,14 @@
         "source": "world-rugby",
         "clause": "16.8"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "",
+        "clause": "16.8"
+      }
     },
     {
       "id": "q_0913",
@@ -42267,7 +43947,14 @@
         "source": "world-rugby",
         "clause": "16.10"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "16.10"
+      }
     },
     {
       "id": "q_0916",
@@ -42313,7 +44000,14 @@
         "source": "world-rugby",
         "clause": "16.10"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "16.10"
+      }
     },
     {
       "id": "q_0917",
@@ -42359,7 +44053,14 @@
         "source": "world-rugby",
         "clause": "16.11a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "16.11a"
+      }
     },
     {
       "id": "q_0918",
@@ -42405,7 +44106,14 @@
         "source": "world-rugby",
         "clause": "16.11a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "16.11a"
+      }
     },
     {
       "id": "q_0919",
@@ -42451,7 +44159,14 @@
         "source": "world-rugby",
         "clause": "16.11b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "16.11b"
+      }
     },
     {
       "id": "q_0920",
@@ -42497,7 +44212,14 @@
         "source": "world-rugby",
         "clause": "16.11c"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "16.11c"
+      }
     },
     {
       "id": "q_0921",
@@ -42543,7 +44265,14 @@
         "source": "world-rugby",
         "clause": "16.11"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "16.11c"
+      }
     },
     {
       "id": "q_0922",
@@ -42589,7 +44318,14 @@
         "source": "world-rugby",
         "clause": "16.12"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "16.12"
+      }
     },
     {
       "id": "q_0923",
@@ -42681,7 +44417,14 @@
         "source": "world-rugby",
         "clause": "16.13"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "16.13"
+      }
     },
     {
       "id": "q_0925",
@@ -42911,7 +44654,14 @@
         "source": "world-rugby",
         "clause": "16.16a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "16.16a"
+      }
     },
     {
       "id": "q_0930",
@@ -42957,7 +44707,14 @@
         "source": "world-rugby",
         "clause": "16.16b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "16.16b"
+      }
     },
     {
       "id": "q_0931",
@@ -43003,7 +44760,14 @@
         "source": "world-rugby",
         "clause": "16.16c"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "16.16c"
+      }
     },
     {
       "id": "q_0932",
@@ -43095,7 +44859,14 @@
         "source": "world-rugby",
         "clause": "16.17"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "",
+        "clause": "16.17"
+      }
     },
     {
       "id": "q_0934",
@@ -43141,7 +44912,14 @@
         "source": "world-rugby",
         "clause": "16.17"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "",
+        "clause": "16.17a"
+      }
     },
     {
       "id": "q_0935",
@@ -43187,7 +44965,14 @@
         "source": "world-rugby",
         "clause": "16.17b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "",
+        "clause": "16.17b"
+      }
     },
     {
       "id": "q_0936",
@@ -43233,7 +45018,14 @@
         "source": "world-rugby",
         "clause": "16.17c"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "",
+        "clause": "16.17c"
+      }
     },
     {
       "id": "q_0937",
@@ -43325,7 +45117,14 @@
         "source": "world-rugby",
         "clause": "16.18"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "16.18"
+      }
     },
     {
       "id": "q_0939",
@@ -43417,7 +45216,14 @@
         "source": "world-rugby",
         "clause": "16.19"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "Put-in to the team that caught the kick",
+        "clause": "16.19"
+      }
     },
     {
       "id": "q_0941",
@@ -43601,7 +45407,14 @@
         "source": "world-rugby",
         "clause": "17"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "17.1a"
+      }
     },
     {
       "id": "q_0945",
@@ -43785,7 +45598,14 @@
         "source": "world-rugby",
         "clause": "17.1a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "17.3"
+      }
     },
     {
       "id": "q_0949",
@@ -43831,7 +45651,14 @@
         "source": "world-rugby",
         "clause": "17.1a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "17.1a"
+      }
     },
     {
       "id": "q_0950",
@@ -43923,7 +45750,14 @@
         "source": "world-rugby",
         "clause": "17.1a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "17.3"
+      }
     },
     {
       "id": "q_0952",
@@ -43969,7 +45803,14 @@
         "source": "world-rugby",
         "clause": "17.1a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "17.1a"
+      }
     },
     {
       "id": "q_0953",
@@ -44061,7 +45902,14 @@
         "source": "world-rugby",
         "clause": "17.1b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "17.1b"
+      }
     },
     {
       "id": "q_0955",
@@ -44107,7 +45955,14 @@
         "source": "world-rugby",
         "clause": "17.1b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "17.1b"
+      }
     },
     {
       "id": "q_0956",
@@ -44153,7 +46008,14 @@
         "source": "world-rugby",
         "clause": "17.1b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "17.1b"
+      }
     },
     {
       "id": "q_0957",
@@ -44199,7 +46061,14 @@
         "source": "world-rugby",
         "clause": "17.1b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "17.1b"
+      }
     },
     {
       "id": "q_0958",
@@ -44245,7 +46114,14 @@
         "source": "world-rugby",
         "clause": "17.1b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "17.1b"
+      }
     },
     {
       "id": "q_0959",
@@ -44291,7 +46167,14 @@
         "source": "world-rugby",
         "clause": "17.1b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "17.1b"
+      }
     },
     {
       "id": "q_0960",
@@ -44429,7 +46312,14 @@
         "source": "world-rugby",
         "clause": "17.1c"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "17.1c"
+      }
     },
     {
       "id": "q_0963",
@@ -44475,7 +46365,14 @@
         "source": "world-rugby",
         "clause": "17.2"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "17.2, 17.3"
+      }
     },
     {
       "id": "q_0964",
@@ -44521,7 +46418,14 @@
         "source": "world-rugby",
         "clause": "17.2"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "On the 5-metre line, in line with the mark",
+        "clause": "17.2, 17.7"
+      }
     },
     {
       "id": "q_0965",
@@ -44613,7 +46517,14 @@
         "source": "world-rugby",
         "clause": "17.3"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "17.3"
+      }
     },
     {
       "id": "q_0967",
@@ -44659,7 +46570,14 @@
         "source": "world-rugby",
         "clause": "17.3"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "17.3"
+      }
     },
     {
       "id": "q_0968",
@@ -44705,7 +46623,14 @@
         "source": "world-rugby",
         "clause": "17.3"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "17.3"
+      }
     },
     {
       "id": "q_0969",
@@ -44751,7 +46676,14 @@
         "source": "world-rugby",
         "clause": "17.3"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "17.3"
+      }
     },
     {
       "id": "q_0970",
@@ -44843,7 +46775,14 @@
         "source": "world-rugby",
         "clause": "17.4"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "17.4"
+      }
     },
     {
       "id": "q_0972",
@@ -44889,7 +46828,14 @@
         "source": "world-rugby",
         "clause": "17.4"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "17.4"
+      }
     },
     {
       "id": "q_0973",
@@ -44935,7 +46881,14 @@
         "source": "world-rugby",
         "clause": "17.4"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "17.3"
+      }
     },
     {
       "id": "q_0974",
@@ -44981,7 +46934,14 @@
         "source": "world-rugby",
         "clause": "17.4"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "17.4"
+      }
     },
     {
       "id": "q_0975",
@@ -45027,7 +46987,14 @@
         "source": "world-rugby",
         "clause": "17.4"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "On the 5-metre line, in line with the mark",
+        "clause": "17.4, 17.7"
+      }
     },
     {
       "id": "q_0976",
@@ -45211,7 +47178,14 @@
         "source": "world-rugby",
         "clause": "17.6"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "Taken by a team-mate",
+        "clause": "17.6"
+      }
     },
     {
       "id": "q_0980",
@@ -45257,7 +47231,14 @@
         "source": "world-rugby",
         "clause": "17.7"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "17.7"
+      }
     },
     {
       "id": "q_0981",
@@ -45303,7 +47284,14 @@
         "source": "world-rugby",
         "clause": "17.7"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "5 metres from the try line, in line with the mark",
+        "clause": "17.7"
+      }
     },
     {
       "id": "q_0982",
@@ -45349,7 +47337,14 @@
         "source": "world-rugby",
         "clause": "17.7"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "On the 5-metre line, in line with the mark",
+        "clause": "17.7"
+      }
     },
     {
       "id": "q_0983",
@@ -45441,7 +47436,14 @@
         "source": "world-rugby",
         "clause": "17.7"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "5 metres from the try line, in line with the mark",
+        "clause": "17.7"
+      }
     },
     {
       "id": "q_0985",
@@ -45487,7 +47489,14 @@
         "source": "world-rugby",
         "clause": "17.7"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "On the 5-metre line, in line with the mark",
+        "clause": "17.7"
+      }
     },
     {
       "id": "q_0986",
@@ -45763,7 +47772,14 @@
         "source": "world-rugby",
         "clause": "18.1a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "",
+        "clause": "18.1a, 18.8a"
+      }
     },
     {
       "id": "q_0992",
@@ -45809,7 +47825,14 @@
         "source": "world-rugby",
         "clause": "18.1a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "",
+        "clause": "18.1a, 18.8a"
+      }
     },
     {
       "id": "q_0993",
@@ -45855,7 +47878,14 @@
         "source": "world-rugby",
         "clause": "18.1a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "18.1a"
+      }
     },
     {
       "id": "q_0994",
@@ -45901,7 +47931,14 @@
         "source": "world-rugby",
         "clause": "18.1b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "Catcher's team's throw",
+        "clause": "18.1b, 18.8a"
+      }
     },
     {
       "id": "q_0995",
@@ -45947,7 +47984,14 @@
         "source": "world-rugby",
         "clause": "18.1b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "",
+        "clause": "18.1b, 18.8a"
+      }
     },
     {
       "id": "q_0996",
@@ -45993,7 +48037,14 @@
         "source": "world-rugby",
         "clause": "18.1b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "",
+        "clause": "18.1b, 18.8a"
+      }
     },
     {
       "id": "q_0997",
@@ -46039,7 +48090,14 @@
         "source": "world-rugby",
         "clause": "18.2a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "18.2a"
+      }
     },
     {
       "id": "q_0998",
@@ -46085,7 +48143,14 @@
         "source": "world-rugby",
         "clause": "18.2a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "18.2a"
+      }
     },
     {
       "id": "q_0999",
@@ -46131,7 +48196,14 @@
         "source": "world-rugby",
         "clause": "18.2b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "18.2b"
+      }
     },
     {
       "id": "q_1000",
@@ -46177,7 +48249,14 @@
         "source": "world-rugby",
         "clause": "18.2b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "18.2b"
+      }
     },
     {
       "id": "q_1001",
@@ -46223,7 +48302,14 @@
         "source": "world-rugby",
         "clause": "18.2c"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "18.2c"
+      }
     },
     {
       "id": "q_1002",
@@ -46269,7 +48355,14 @@
         "source": "world-rugby",
         "clause": "18.2c"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "18.2c"
+      }
     },
     {
       "id": "q_1003",
@@ -46315,7 +48408,14 @@
         "source": "world-rugby",
         "clause": "18.2d"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "18.2d"
+      }
     },
     {
       "id": "q_1004",
@@ -46453,7 +48553,14 @@
         "source": "world-rugby",
         "clause": "18.3"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "18.3"
+      }
     },
     {
       "id": "q_1007",
@@ -46683,7 +48790,14 @@
         "source": "world-rugby",
         "clause": "18.4b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "Or a scrum: non-throwing team's choice",
+        "clause": "18.4b"
+      }
     },
     {
       "id": "q_1012",
@@ -46775,7 +48889,14 @@
         "source": "world-rugby",
         "clause": "18.4c"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "Or a scrum: non-throwing team's choice",
+        "clause": "18.4c"
+      }
     },
     {
       "id": "q_1014",
@@ -46867,7 +48988,14 @@
         "source": "world-rugby",
         "clause": "18.4"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "Or a scrum: non-throwing team's choice",
+        "clause": "18.4"
+      }
     },
     {
       "id": "q_1016",
@@ -46913,7 +49041,14 @@
         "source": "world-rugby",
         "clause": "18.5a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "Same team throws in",
+        "clause": "18.5a"
+      }
     },
     {
       "id": "q_1017",
@@ -46959,7 +49094,14 @@
         "source": "world-rugby",
         "clause": "18.5b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "Same team throws in",
+        "clause": "18.5b"
+      }
     },
     {
       "id": "q_1018",
@@ -47051,7 +49193,14 @@
         "source": "world-rugby",
         "clause": "18.5b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "Same team throws in",
+        "clause": "18.5b"
+      }
     },
     {
       "id": "q_1020",
@@ -47097,7 +49246,14 @@
         "source": "world-rugby",
         "clause": "18.5c"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "Same team throws in",
+        "clause": "18.5c"
+      }
     },
     {
       "id": "q_1021",
@@ -47143,7 +49299,14 @@
         "source": "world-rugby",
         "clause": "18.5"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "Same team throws in",
+        "clause": "18.5"
+      }
     },
     {
       "id": "q_1022",
@@ -47189,7 +49352,14 @@
         "source": "world-rugby",
         "clause": "18.6"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "18.6"
+      }
     },
     {
       "id": "q_1023",
@@ -47281,7 +49451,14 @@
         "source": "world-rugby",
         "clause": "18.7"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "In line with where it was kicked",
+        "clause": "18.7, 18.8d"
+      }
     },
     {
       "id": "q_1025",
@@ -47327,7 +49504,14 @@
         "source": "world-rugby",
         "clause": "18.8a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "",
+        "clause": "18.8a"
+      }
     },
     {
       "id": "q_1026",
@@ -47373,7 +49557,14 @@
         "source": "world-rugby",
         "clause": "18.8a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "",
+        "clause": "18.8a"
+      }
     },
     {
       "id": "q_1027",
@@ -47419,7 +49610,14 @@
         "source": "world-rugby",
         "clause": "18.8a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "",
+        "clause": "18.8a"
+      }
     },
     {
       "id": "q_1028",
@@ -47465,7 +49663,14 @@
         "source": "world-rugby",
         "clause": "18.8a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "",
+        "clause": "18.8a"
+      }
     },
     {
       "id": "q_1029",
@@ -47511,7 +49716,14 @@
         "source": "world-rugby",
         "clause": "18.8a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "",
+        "clause": "18.8a"
+      }
     },
     {
       "id": "q_1030",
@@ -47557,7 +49769,14 @@
         "source": "world-rugby",
         "clause": "18.8a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "",
+        "clause": "18.8a"
+      }
     },
     {
       "id": "q_1031",
@@ -47603,7 +49822,14 @@
         "source": "world-rugby",
         "clause": "18.8a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "Kicking team's throw",
+        "clause": "18.8a"
+      }
     },
     {
       "id": "q_1032",
@@ -47741,7 +49967,14 @@
         "source": "world-rugby",
         "clause": "18.8a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "",
+        "clause": "18.8a"
+      }
     },
     {
       "id": "q_1035",
@@ -47787,7 +50020,14 @@
         "source": "world-rugby",
         "clause": "18.8a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "Kicking team's throw",
+        "clause": "18.8a"
+      }
     },
     {
       "id": "q_1036",
@@ -47833,7 +50073,14 @@
         "source": "world-rugby",
         "clause": "18.8a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "",
+        "clause": "18.8a"
+      }
     },
     {
       "id": "q_1037",
@@ -47879,7 +50126,14 @@
         "source": "world-rugby",
         "clause": "18.8b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "On the halfway line",
+        "clause": "12.8, 18.8b"
+      }
     },
     {
       "id": "q_1038",
@@ -47925,7 +50179,14 @@
         "source": "world-rugby",
         "clause": "18.8b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "On the 22-metre line",
+        "clause": "12.13d, 18.8b"
+      }
     },
     {
       "id": "q_1039",
@@ -47971,7 +50232,14 @@
         "source": "world-rugby",
         "clause": "18.8c"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "Kicking team's throw",
+        "clause": "18.8c"
+      }
     },
     {
       "id": "q_1040",
@@ -48017,7 +50285,14 @@
         "source": "world-rugby",
         "clause": "18.8c"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "Kicking team's throw",
+        "clause": "18.8c"
+      }
     },
     {
       "id": "q_1041",
@@ -48063,7 +50338,14 @@
         "source": "world-rugby",
         "clause": "18.8c"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "Kicking team's throw",
+        "clause": "18.8c"
+      }
     },
     {
       "id": "q_1043",
@@ -48109,7 +50391,14 @@
         "source": "world-rugby",
         "clause": "18.8d"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "Where the ball went into touch",
+        "clause": "18.8d"
+      }
     },
     {
       "id": "q_1044",
@@ -48155,7 +50444,14 @@
         "source": "world-rugby",
         "clause": "18.8d"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "In line with where it was kicked",
+        "clause": "18.8d"
+      }
     },
     {
       "id": "q_1045",
@@ -48201,7 +50497,14 @@
         "source": "world-rugby",
         "clause": "18.8d"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "Where the ball went into touch",
+        "clause": "18.8d"
+      }
     },
     {
       "id": "q_1046",
@@ -48247,7 +50550,14 @@
         "source": "world-rugby",
         "clause": "18.8d"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "Where the ball went into touch",
+        "clause": "18.8d"
+      }
     },
     {
       "id": "q_1047",
@@ -48293,7 +50603,14 @@
         "source": "world-rugby",
         "clause": "18.8d"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "In line with where it was kicked",
+        "clause": "18.8d"
+      }
     },
     {
       "id": "q_1048",
@@ -48339,7 +50656,14 @@
         "source": "world-rugby",
         "clause": "18.8d"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "In line with where it was kicked",
+        "clause": "18.8d"
+      }
     },
     {
       "id": "q_1049",
@@ -48385,7 +50709,14 @@
         "source": "world-rugby",
         "clause": "18.8d"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "",
+        "clause": "18.8d"
+      }
     },
     {
       "id": "q_1050",
@@ -48431,7 +50762,14 @@
         "source": "world-rugby",
         "clause": "18.8d"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "Where the ball went into touch",
+        "clause": "18.8d"
+      }
     },
     {
       "id": "q_1051",
@@ -48477,7 +50815,14 @@
         "source": "world-rugby",
         "clause": "18.8e"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "In line with where it was kicked",
+        "clause": "18.8e"
+      }
     },
     {
       "id": "q_1052",
@@ -48523,7 +50868,14 @@
         "source": "world-rugby",
         "clause": "18.8e"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "Where the ball went into touch",
+        "clause": "18.8e"
+      }
     },
     {
       "id": "q_1053",
@@ -48569,7 +50921,14 @@
         "source": "world-rugby",
         "clause": "18.8e"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "In line with where it was kicked",
+        "clause": "18.8e"
+      }
     },
     {
       "id": "q_1054",
@@ -48615,7 +50974,14 @@
         "source": "world-rugby",
         "clause": "18.8f"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "",
+        "clause": "11.1, 18.8f"
+      }
     },
     {
       "id": "q_1055",
@@ -48661,7 +51027,14 @@
         "source": "world-rugby",
         "clause": "18.8f"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "At the original lineout",
+        "clause": "18.8f, 20.4a"
+      }
     },
     {
       "id": "q_1056",
@@ -48707,7 +51080,14 @@
         "source": "world-rugby",
         "clause": "18.8f"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "At the original lineout",
+        "clause": "18.8f"
+      }
     },
     {
       "id": "q_1057",
@@ -49075,7 +51455,14 @@
         "source": "world-rugby",
         "clause": "18.10"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "18.10"
+      }
     },
     {
       "id": "q_1065",
@@ -49213,7 +51600,14 @@
         "source": "world-rugby",
         "clause": "18.12"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "18.12"
+      }
     },
     {
       "id": "q_1068",
@@ -49305,7 +51699,14 @@
         "source": "world-rugby",
         "clause": "18.14"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "18.14"
+      }
     },
     {
       "id": "q_1070",
@@ -49397,7 +51798,14 @@
         "source": "world-rugby",
         "clause": "18.14"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "18.14"
+      }
     },
     {
       "id": "q_1072",
@@ -49765,7 +52173,14 @@
         "source": "world-rugby",
         "clause": "18.16"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "18.16"
+      }
     },
     {
       "id": "q_1080",
@@ -49995,7 +52410,14 @@
         "source": "world-rugby",
         "clause": "18.21"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "18.21"
+      }
     },
     {
       "id": "q_1085",
@@ -50179,7 +52601,14 @@
         "source": "world-rugby",
         "clause": "18.19"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "18.19"
+      }
     },
     {
       "id": "q_1089",
@@ -50271,7 +52700,14 @@
         "source": "world-rugby",
         "clause": "18.20"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "18.20"
+      }
     },
     {
       "id": "q_1091",
@@ -50363,7 +52799,14 @@
         "source": "world-rugby",
         "clause": "18.22"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "Or a scrum: non-throwing team's choice",
+        "clause": "18.22"
+      }
     },
     {
       "id": "q_1093",
@@ -50455,7 +52898,14 @@
         "source": "world-rugby",
         "clause": "18.23a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "18.23a"
+      }
     },
     {
       "id": "q_1095",
@@ -50501,7 +52951,14 @@
         "source": "world-rugby",
         "clause": "18.23a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "Or a scrum: non-throwing team's choice",
+        "clause": "18.23a"
+      }
     },
     {
       "id": "q_1096",
@@ -50639,7 +53096,14 @@
         "source": "world-rugby",
         "clause": "18.23b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "Or a scrum: non-throwing team's choice",
+        "clause": "18.23b"
+      }
     },
     {
       "id": "q_1099",
@@ -50685,7 +53149,14 @@
         "source": "world-rugby",
         "clause": "18.23b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "Put-in to the team that first threw in",
+        "clause": "18.23b"
+      }
     },
     {
       "id": "q_1100",
@@ -50731,7 +53202,14 @@
         "source": "world-rugby",
         "clause": "18.23c"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "18.23c"
+      }
     },
     {
       "id": "q_1101",
@@ -50777,7 +53255,14 @@
         "source": "world-rugby",
         "clause": "18.24"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "18.24"
+      }
     },
     {
       "id": "q_1102",
@@ -50823,7 +53308,14 @@
         "source": "world-rugby",
         "clause": "18.25"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "18.25"
+      }
     },
     {
       "id": "q_1103",
@@ -51053,7 +53545,14 @@
         "source": "world-rugby",
         "clause": "18.28"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "18.28"
+      }
     },
     {
       "id": "q_1108",
@@ -51191,7 +53690,14 @@
         "source": "world-rugby",
         "clause": "18.29b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "18.29b"
+      }
     },
     {
       "id": "q_1111",
@@ -51283,7 +53789,14 @@
         "source": "world-rugby",
         "clause": "18.29c"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "18.29c"
+      }
     },
     {
       "id": "q_1113",
@@ -51421,7 +53934,14 @@
         "source": "world-rugby",
         "clause": "18.29e"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "18.29e, 9.17"
+      }
     },
     {
       "id": "q_1116",
@@ -51467,7 +53987,14 @@
         "source": "world-rugby",
         "clause": "18.29e"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "18.29e"
+      }
     },
     {
       "id": "q_1117",
@@ -52157,7 +54684,14 @@
         "source": "world-rugby",
         "clause": "18.36"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "18.36"
+      }
     },
     {
       "id": "q_1132",
@@ -52201,7 +54735,7 @@
       "explanation": "The lineout ends when the ball or a player in possession of it leaves the lineout.",
       "lawReference": {
         "source": "world-rugby",
-        "clause": "18.37a"
+        "clause": "18.38a"
       },
       "aiGenerated": true
     },
@@ -52247,7 +54781,7 @@
       "explanation": "The lineout ends when the ball or a player in possession enters the area between the touchline and the five-metre line.",
       "lawReference": {
         "source": "world-rugby",
-        "clause": "18.37a"
+        "clause": "18.38a"
       },
       "aiGenerated": true
     },
@@ -52293,7 +54827,7 @@
       "explanation": "The lineout ends when the ball goes beyond the 15-metre line.",
       "lawReference": {
         "source": "world-rugby",
-        "clause": "18.37a"
+        "clause": "18.38a"
       },
       "aiGenerated": true
     },
@@ -52339,7 +54873,7 @@
       "explanation": "The lineout ends when the ball or a player in possession goes beyond the 15-metre line.",
       "lawReference": {
         "source": "world-rugby",
-        "clause": "18.37a"
+        "clause": "18.38a"
       },
       "aiGenerated": true
     },
@@ -52385,7 +54919,7 @@
       "explanation": "The lineout ends when a ruck or maul forms and all of the feet of all of the players in it move beyond the mark of touch.",
       "lawReference": {
         "source": "world-rugby",
-        "clause": "18.37b"
+        "clause": "18.38b"
       },
       "aiGenerated": true
     },
@@ -52431,7 +54965,7 @@
       "explanation": "All of the feet of all of the players in the maul must move beyond the mark of touch before the lineout ends.",
       "lawReference": {
         "source": "world-rugby",
-        "clause": "18.37b"
+        "clause": "18.38b"
       },
       "aiGenerated": true
     },
@@ -52477,7 +55011,7 @@
       "explanation": "The lineout ends when the ball becomes unplayable, as well as when the ball leaves it or a ruck or maul moves beyond the mark of touch.",
       "lawReference": {
         "source": "world-rugby",
-        "clause": "18.37c"
+        "clause": "18.38c"
       },
       "aiGenerated": true
     },
@@ -52523,7 +55057,7 @@
       "explanation": "Other than by moving to the receiver position if that position is empty, no lineout player may leave the lineout until it has ended.",
       "lawReference": {
         "source": "world-rugby",
-        "clause": "18.38"
+        "clause": "18.37"
       },
       "aiGenerated": true
     },
@@ -52617,7 +55151,14 @@
         "source": "world-rugby",
         "clause": "19.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "",
+        "clause": "11.1, 19.1"
+      }
     },
     {
       "id": "q_1142",
@@ -52663,7 +55204,14 @@
         "source": "world-rugby",
         "clause": "19.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "",
+        "clause": "11.1, 19.1"
+      }
     },
     {
       "id": "q_1143",
@@ -52709,7 +55257,14 @@
         "source": "world-rugby",
         "clause": "19.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "15 metres in, on the mark of touch",
+        "clause": "19.1"
+      }
     },
     {
       "id": "q_1144",
@@ -52755,7 +55310,14 @@
         "source": "world-rugby",
         "clause": "19.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "15 metres in, on the mark of touch",
+        "clause": "18.23, 19.1"
+      }
     },
     {
       "id": "q_1145",
@@ -52801,7 +55363,14 @@
         "source": "world-rugby",
         "clause": "19.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "Where the offending team last played the ball",
+        "clause": "10.4, 19.1"
+      }
     },
     {
       "id": "q_1146",
@@ -52847,7 +55416,14 @@
         "source": "world-rugby",
         "clause": "19.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "",
+        "clause": "20.3, 19.1"
+      }
     },
     {
       "id": "q_1147",
@@ -52893,7 +55469,14 @@
         "source": "world-rugby",
         "clause": "19.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "5 metres out, attacking team's put-in",
+        "clause": "19.1"
+      }
     },
     {
       "id": "q_1148",
@@ -52939,7 +55522,14 @@
         "source": "world-rugby",
         "clause": "19.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "Put-in to the team last moving forward",
+        "clause": "14.11d, 19.1"
+      }
     },
     {
       "id": "q_1149",
@@ -52960,32 +55550,39 @@
       "validFrom": "2026-01-01",
       "validUntil": null,
       "difficulty": 2,
-      "stem": "A ruck becomes unplayable and neither team was moving forward. Which team throws in at the scrum?",
+      "stem": "A ruck becomes unplayable with no offence seen. Where is the scrum formed?",
       "options": [
         {
           "id": "a",
-          "text": "The team that took the ball into the ruck"
+          "text": "At the point closest to the ruck"
         },
         {
           "id": "b",
-          "text": "The team that did not take the ball into the ruck"
+          "text": "Where the tackle before the ruck was made"
         },
         {
           "id": "c",
-          "text": "The defending team"
+          "text": "On the 15-metre line, level with the ruck"
         },
         {
           "id": "d",
-          "text": "The attacking team"
+          "text": "Five metres from the nearest try line"
         }
       ],
-      "correctOptionId": "d",
-      "explanation": "After an unplayable tackle or ruck, if neither team was moving forward, the attacking team throws in.",
+      "correctOptionId": "a",
+      "explanation": "The scrum is formed at the point closest to the ruck, and the team last moving forward throws in.",
       "lawReference": {
         "source": "world-rugby",
         "clause": "19.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "Put-in to the team last moving forward",
+        "clause": "15.20, 19.1"
+      }
     },
     {
       "id": "q_1150",
@@ -53031,7 +55628,14 @@
         "source": "world-rugby",
         "clause": "19.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "Put-in to the team not in possession at the start",
+        "clause": "16.17, 19.1"
+      }
     },
     {
       "id": "q_1151",
@@ -53077,7 +55681,14 @@
         "source": "world-rugby",
         "clause": "19.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "Put-in to the team last moving forward",
+        "clause": "16.17, 19.1"
+      }
     },
     {
       "id": "q_1152",
@@ -53098,32 +55709,39 @@
       "validFrom": "2026-01-01",
       "validUntil": null,
       "difficulty": 3,
-      "stem": "A maul ends unsuccessfully. The referee cannot decide which team had possession at the start, and neither team was moving forward. Which team throws in?",
+      "stem": "A maul ends unsuccessfully. Where is the scrum formed?",
       "options": [
         {
           "id": "a",
-          "text": "The defending team"
+          "text": "Where the maul started"
         },
         {
           "id": "b",
-          "text": "The team with the ball when the maul stopped"
+          "text": "At the point closest to where the maul ended"
         },
         {
           "id": "c",
-          "text": "The team that last won a lineout"
+          "text": "On the 15-metre line, level with the maul"
         },
         {
           "id": "d",
-          "text": "The attacking team"
+          "text": "Where the ball-carrier was first held"
         }
       ],
-      "correctOptionId": "d",
-      "explanation": "If possession at the start cannot be decided and neither team was moving forward, the attacking team throws in.",
+      "correctOptionId": "b",
+      "explanation": "The scrum is formed at the point closest to where the maul ended, and the team not in possession at the start of the maul throws in.",
       "lawReference": {
         "source": "world-rugby",
         "clause": "19.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "Put-in to the team not in possession at the start",
+        "clause": "16.17, 19.1"
+      }
     },
     {
       "id": "q_1153",
@@ -53169,7 +55787,14 @@
         "source": "world-rugby",
         "clause": "19.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "Put-in to the team in possession at the start",
+        "clause": "16.19, 19.1"
+      }
     },
     {
       "id": "q_1154",
@@ -53194,7 +55819,7 @@
       "options": [
         {
           "id": "a",
-          "text": "As near as possible to the middle of the halfway line"
+          "text": "At the point closest to where the ball was kicked"
         },
         {
           "id": "b",
@@ -53210,12 +55835,19 @@
         }
       ],
       "correctOptionId": "a",
-      "explanation": "The scrum is as near as possible to the middle point of the line behind which the kick was taken, which for a kick-off is the halfway line.",
+      "explanation": "The scrum is at the point closest to where the ball was kicked, and the non-kicking team throws in.",
       "lawReference": {
         "source": "world-rugby",
         "clause": "19.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "",
+        "clause": "12.1, 19.1"
+      }
     },
     {
       "id": "q_1155",
@@ -53261,7 +55893,14 @@
         "source": "world-rugby",
         "clause": "19.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "Put-in to the team not in possession",
+        "clause": "15.17, 19.1"
+      }
     },
     {
       "id": "q_1156",
@@ -53307,7 +55946,14 @@
         "source": "world-rugby",
         "clause": "19.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "Put-in to the team that last played the ball",
+        "clause": "6.10, 19.1"
+      }
     },
     {
       "id": "q_1157",
@@ -53353,7 +55999,14 @@
         "source": "world-rugby",
         "clause": "19.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "Put-in to the team last in possession",
+        "clause": "19.1"
+      }
     },
     {
       "id": "q_1158",
@@ -53399,7 +56052,14 @@
         "source": "world-rugby",
         "clause": "19.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "Where the ball was last played",
+        "clause": "19.1"
+      }
     },
     {
       "id": "q_1159",
@@ -53445,7 +56105,14 @@
         "source": "world-rugby",
         "clause": "19.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "",
+        "clause": "8.21, 19.1"
+      }
     },
     {
       "id": "q_1160",
@@ -53482,16 +56149,23 @@
         },
         {
           "id": "d",
-          "text": "The team last moving forward or, failing that, the attacking team"
+          "text": "The team that was last moving forward"
         }
       ],
       "correctOptionId": "d",
-      "explanation": "For any other reason not covered in law, the team that was last moving forward throws in or, if neither was, the attacking team.",
+      "explanation": "For any reason not covered elsewhere in law, the team that was last moving forward throws in.",
       "lawReference": {
         "source": "world-rugby",
         "clause": "19.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "Put-in to the team last moving forward",
+        "clause": "19.1"
+      }
     },
     {
       "id": "q_1161",
@@ -53675,7 +56349,14 @@
         "source": "world-rugby",
         "clause": "19.4"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "19.4"
+      }
     },
     {
       "id": "q_1165",
@@ -53905,7 +56586,14 @@
         "source": "world-rugby",
         "clause": "19.5"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "19.5"
+      }
     },
     {
       "id": "q_1170",
@@ -54273,7 +56961,14 @@
         "source": "world-rugby",
         "clause": "19.7"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "19.7d"
+      }
     },
     {
       "id": "q_1178",
@@ -55009,7 +57704,14 @@
         "source": "world-rugby",
         "clause": "19.10"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "19.10c"
+      }
     },
     {
       "id": "q_1194",
@@ -55239,7 +57941,14 @@
         "source": "world-rugby",
         "clause": "19.11"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "19.11c"
+      }
     },
     {
       "id": "q_1199",
@@ -55469,7 +58178,14 @@
         "source": "world-rugby",
         "clause": "19.12"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "19.12a"
+      }
     },
     {
       "id": "q_1204",
@@ -55791,7 +58507,14 @@
         "source": "world-rugby",
         "clause": "19.15"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "19.15f"
+      }
     },
     {
       "id": "q_1211",
@@ -55837,7 +58560,14 @@
         "source": "world-rugby",
         "clause": "19.15c"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "19.15c"
+      }
     },
     {
       "id": "q_1212",
@@ -55975,7 +58705,14 @@
         "source": "world-rugby",
         "clause": "19.17"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "19.17"
+      }
     },
     {
       "id": "q_1215",
@@ -56113,7 +58850,14 @@
         "source": "world-rugby",
         "clause": "19.19"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "19.19"
+      }
     },
     {
       "id": "q_1218",
@@ -56205,7 +58949,14 @@
         "source": "world-rugby",
         "clause": "19.20"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "19.20"
+      }
     },
     {
       "id": "q_1220",
@@ -56297,7 +59048,14 @@
         "source": "world-rugby",
         "clause": "19.21"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "19.21"
+      }
     },
     {
       "id": "q_1222",
@@ -56389,7 +59147,14 @@
         "source": "world-rugby",
         "clause": "19.22"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "19.22"
+      }
     },
     {
       "id": "q_1224",
@@ -56435,7 +59200,14 @@
         "source": "world-rugby",
         "clause": "19.23"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "19.23"
+      }
     },
     {
       "id": "q_1225",
@@ -56527,7 +59299,14 @@
         "source": "world-rugby",
         "clause": "19.24"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "19.24"
+      }
     },
     {
       "id": "q_1227",
@@ -56757,7 +59536,14 @@
         "source": "world-rugby",
         "clause": "19.26"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "Put-in to the team not in possession",
+        "clause": "19.26, 19.1"
+      }
     },
     {
       "id": "q_1232",
@@ -57171,7 +59957,14 @@
         "source": "world-rugby",
         "clause": "19.31"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "19.31"
+      }
     },
     {
       "id": "q_1241",
@@ -57309,7 +60102,14 @@
         "source": "world-rugby",
         "clause": "19.34a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "Reset: same team throws in",
+        "clause": "19.34a, 19.35"
+      }
     },
     {
       "id": "q_1244",
@@ -57355,7 +60155,14 @@
         "source": "world-rugby",
         "clause": "19.34b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "Reset: same team throws in",
+        "clause": "19.34b, 19.35"
+      }
     },
     {
       "id": "q_1245",
@@ -57493,7 +60300,14 @@
         "source": "world-rugby",
         "clause": "19.34d"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "Reset: same team throws in",
+        "clause": "19.34d, 19.35"
+      }
     },
     {
       "id": "q_1248",
@@ -57539,7 +60353,14 @@
         "source": "world-rugby",
         "clause": "19.34e"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "Reset: same team throws in",
+        "clause": "19.34e, 19.35"
+      }
     },
     {
       "id": "q_1249",
@@ -57585,7 +60406,14 @@
         "source": "world-rugby",
         "clause": "19.34e"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "19.34e"
+      }
     },
     {
       "id": "q_1250",
@@ -57631,7 +60459,14 @@
         "source": "world-rugby",
         "clause": "19.35"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "Reset: same team throws in",
+        "clause": "19.35"
+      }
     },
     {
       "id": "q_1251",
@@ -57907,7 +60742,14 @@
         "source": "world-rugby",
         "clause": "19.37a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "19.37a"
+      }
     },
     {
       "id": "q_1257",
@@ -57953,7 +60795,14 @@
         "source": "world-rugby",
         "clause": "19.37b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "19.37b"
+      }
     },
     {
       "id": "q_1258",
@@ -57999,7 +60848,14 @@
         "source": "world-rugby",
         "clause": "19.37c"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "19.37c"
+      }
     },
     {
       "id": "q_1259",
@@ -58045,7 +60901,14 @@
         "source": "world-rugby",
         "clause": "19.37d"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "19.37d"
+      }
     },
     {
       "id": "q_1260",
@@ -58091,7 +60954,14 @@
         "source": "world-rugby",
         "clause": "19.37e"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "19.37e"
+      }
     },
     {
       "id": "q_1261",
@@ -58137,7 +61007,14 @@
         "source": "world-rugby",
         "clause": "19.38a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "19.38a"
+      }
     },
     {
       "id": "q_1262",
@@ -58183,7 +61060,14 @@
         "source": "world-rugby",
         "clause": "19.38b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "19.38b"
+      }
     },
     {
       "id": "q_1263",
@@ -58229,7 +61113,14 @@
         "source": "world-rugby",
         "clause": "19.38c"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "19.38c"
+      }
     },
     {
       "id": "q_1264",
@@ -58275,7 +61166,14 @@
         "source": "world-rugby",
         "clause": "19.38d"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "19.38d"
+      }
     },
     {
       "id": "q_1265",
@@ -58321,7 +61219,14 @@
         "source": "world-rugby",
         "clause": "19.38e"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "19.38e"
+      }
     },
     {
       "id": "q_1266",
@@ -58367,7 +61272,14 @@
         "source": "world-rugby",
         "clause": "19.38f"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "19.38f"
+      }
     },
     {
       "id": "q_1267",
@@ -58413,7 +61325,14 @@
         "source": "world-rugby",
         "clause": "19.38"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "",
+        "clause": "19.38d"
+      }
     },
     {
       "id": "q_1268",
@@ -58459,7 +61378,14 @@
         "source": "world-rugby",
         "clause": "19.38"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "19.38b"
+      }
     },
     {
       "id": "q_1269",
@@ -58735,7 +61661,14 @@
         "source": "world-rugby",
         "clause": "20.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "20.1"
+      }
     },
     {
       "id": "q_1275",
@@ -58781,7 +61714,14 @@
         "source": "world-rugby",
         "clause": "20.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "Where play would have restarted",
+        "clause": "20.1"
+      }
     },
     {
       "id": "q_1276",
@@ -58827,7 +61767,14 @@
         "source": "world-rugby",
         "clause": "20.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "On the 15-metre line, in line with the restart",
+        "clause": "20.1"
+      }
     },
     {
       "id": "q_1277",
@@ -58873,7 +61820,14 @@
         "source": "world-rugby",
         "clause": "20.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "Anywhere on the drop-out's sanction line",
+        "clause": "20.1"
+      }
     },
     {
       "id": "q_1278",
@@ -58919,7 +61873,14 @@
         "source": "world-rugby",
         "clause": "20.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "On the 15-metre line, in line with the offence",
+        "clause": "20.1"
+      }
     },
     {
       "id": "q_1279",
@@ -58965,7 +61926,14 @@
         "source": "world-rugby",
         "clause": "20.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "On the 5-metre line, at least 15 m from touch",
+        "clause": "20.1"
+      }
     },
     {
       "id": "q_1280",
@@ -59011,7 +61979,14 @@
         "source": "world-rugby",
         "clause": "20.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "15 metres in, on the mark of touch",
+        "clause": "20.1"
+      }
     },
     {
       "id": "q_1281",
@@ -59057,7 +62032,14 @@
         "source": "world-rugby",
         "clause": "20.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "On the offending team's offside line",
+        "clause": "20.1"
+      }
     },
     {
       "id": "q_1282",
@@ -59103,7 +62085,14 @@
         "source": "world-rugby",
         "clause": "20.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "10 metres further on",
+        "clause": "20.1"
+      }
     },
     {
       "id": "q_1283",
@@ -59149,7 +62138,14 @@
         "source": "world-rugby",
         "clause": "20.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "5 metres from the try line, in line with it",
+        "clause": "20.1"
+      }
     },
     {
       "id": "q_1284",
@@ -59195,7 +62191,14 @@
         "source": "world-rugby",
         "clause": "20.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "5 metres from the try line, in line with it",
+        "clause": "20.1"
+      }
     },
     {
       "id": "q_1285",
@@ -59241,7 +62244,14 @@
         "source": "world-rugby",
         "clause": "20.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "Or where the ball lands: kicking team's choice",
+        "clause": "9.25, 20.1"
+      }
     },
     {
       "id": "q_1286",
@@ -59287,7 +62297,14 @@
         "source": "world-rugby",
         "clause": "20.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "Or where the ball lands: kicking team's choice",
+        "clause": "9.25, 20.1"
+      }
     },
     {
       "id": "q_1287",
@@ -59333,7 +62350,14 @@
         "source": "world-rugby",
         "clause": "20.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "Or 15 m in, where it went into touch: kicking team's choice",
+        "clause": "9.25, 20.1"
+      }
     },
     {
       "id": "q_1288",
@@ -59379,7 +62403,14 @@
         "source": "world-rugby",
         "clause": "20.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "Or 15 m in where it landed: kicking team's choice",
+        "clause": "9.25, 20.1"
+      }
     },
     {
       "id": "q_1289",
@@ -59425,7 +62456,14 @@
         "source": "world-rugby",
         "clause": "20.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "Or 5 m out from the try line: kicking team's choice",
+        "clause": "9.25, 20.1"
+      }
     },
     {
       "id": "q_1290",
@@ -59471,7 +62509,14 @@
         "source": "world-rugby",
         "clause": "20.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "Or where the ball lands: kicking team's choice",
+        "clause": "9.25, 20.1"
+      }
     },
     {
       "id": "q_1291",
@@ -59517,7 +62562,14 @@
         "source": "world-rugby",
         "clause": "20.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "5 metres out, at least 15 metres from touch",
+        "clause": "9.25, 20.1"
+      }
     },
     {
       "id": "q_1292",
@@ -59563,7 +62615,14 @@
         "source": "world-rugby",
         "clause": "20.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "Level with the offence, 15 metres in",
+        "clause": "9.7b, 20.1"
+      }
     },
     {
       "id": "q_1293",
@@ -59609,7 +62668,14 @@
         "source": "world-rugby",
         "clause": "20.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "On the 5-metre line, at least 15 m from touch",
+        "clause": "9.7b, 20.1"
+      }
     },
     {
       "id": "q_1294",
@@ -59655,7 +62721,14 @@
         "source": "world-rugby",
         "clause": "20.1"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "On the 5-metre line, in line with the offence",
+        "clause": "9.7b, 20.1"
+      }
     },
     {
       "id": "q_1295",
@@ -59793,7 +62866,14 @@
         "source": "world-rugby",
         "clause": "20.2"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "kick-retaken",
+        "card": null,
+        "detail": "",
+        "clause": "20.2"
+      }
     },
     {
       "id": "q_1298",
@@ -59839,7 +62919,14 @@
         "source": "world-rugby",
         "clause": "20.3"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "",
+        "clause": "20.3"
+      }
     },
     {
       "id": "q_1299",
@@ -59931,7 +63018,14 @@
         "source": "world-rugby",
         "clause": "20.4a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "Or a lineout or scrum at the same mark",
+        "clause": "20.4a"
+      }
     },
     {
       "id": "q_1301",
@@ -59977,7 +63071,14 @@
         "source": "world-rugby",
         "clause": "20.4b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "Or a lineout at the same mark",
+        "clause": "20.4b"
+      }
     },
     {
       "id": "q_1302",
@@ -60023,7 +63124,14 @@
         "source": "world-rugby",
         "clause": "20.4"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "At the same mark",
+        "clause": "20.4a"
+      }
     },
     {
       "id": "q_1303",
@@ -60483,7 +63591,14 @@
         "source": "world-rugby",
         "clause": "20.10"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "",
+        "clause": "20.10"
+      }
     },
     {
       "id": "q_1313",
@@ -60575,7 +63690,14 @@
         "source": "world-rugby",
         "clause": "20.11"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "",
+        "clause": "20.11"
+      }
     },
     {
       "id": "q_1315",
@@ -60713,7 +63835,14 @@
         "source": "world-rugby",
         "clause": "20.11"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "",
+        "clause": "20.11"
+      }
     },
     {
       "id": "q_1318",
@@ -60805,7 +63934,14 @@
         "source": "world-rugby",
         "clause": "20"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "",
+        "clause": "20.11"
+      }
     },
     {
       "id": "q_1320",
@@ -61081,7 +64217,14 @@
         "source": "world-rugby",
         "clause": "20.14"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "20.14"
+      }
     },
     {
       "id": "q_1326",
@@ -61173,7 +64316,14 @@
         "source": "world-rugby",
         "clause": "20.15"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "10 metres in front of the original mark",
+        "clause": "20.15"
+      }
     },
     {
       "id": "q_1328",
@@ -61219,7 +64369,14 @@
         "source": "world-rugby",
         "clause": "20.15"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "free-kick",
+        "card": null,
+        "detail": "10 metres in front of the original mark",
+        "clause": "20.15"
+      }
     },
     {
       "id": "q_1329",
@@ -61265,7 +64422,14 @@
         "source": "world-rugby",
         "clause": "20.15"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "10 metres in front of the original mark",
+        "clause": "20.15"
+      }
     },
     {
       "id": "q_1330",
@@ -61449,7 +64613,14 @@
         "source": "world-rugby",
         "clause": "20.17"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "At the mark, charging team's put-in",
+        "clause": "20.17"
+      }
     },
     {
       "id": "q_1334",
@@ -61495,7 +64666,14 @@
         "source": "world-rugby",
         "clause": "20.17"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "At the mark, charging team's put-in",
+        "clause": "20.17"
+      }
     },
     {
       "id": "q_1335",
@@ -62436,7 +65614,7 @@
       "validFrom": "2026-01-01",
       "validUntil": null,
       "difficulty": 3,
-      "stem": "An attacker grounds the ball in in-goal while a foot is touching the dead-ball line at the same moment. What is the decision?",
+      "stem": "An attacker carries the ball into in-goal and grounds it while a foot is touching the dead-ball line. What is the decision?",
       "options": [
         {
           "id": "a",
@@ -62448,7 +65626,7 @@
         },
         {
           "id": "c",
-          "text": "22-metre drop-out to the defending team"
+          "text": "Try line drop-out to the defending team"
         },
         {
           "id": "d",
@@ -62456,12 +65634,19 @@
         }
       ],
       "correctOptionId": "c",
-      "explanation": "An attacker who grounds the ball while simultaneously touching the dead-ball line or touch-in-goal line concedes a 22-metre drop-out.",
+      "explanation": "Grounding the ball while touching the dead-ball line makes it dead. As the attackers took the ball into in-goal, play restarts with a try line drop-out.",
       "lawReference": {
         "source": "world-rugby",
         "clause": "21.4"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "try-line-drop-out",
+        "card": null,
+        "detail": "",
+        "clause": "21.4, 12.12a"
+      }
     },
     {
       "id": "q_1356",
@@ -62482,7 +65667,7 @@
       "validFrom": "2026-01-01",
       "validUntil": null,
       "difficulty": 3,
-      "stem": "An attacker holding the ball grounds it in in-goal and simultaneously touches the touch-in-goal line. What is the decision?",
+      "stem": "An attacker carries the ball into in-goal and grounds it while touching the touch-in-goal line. What is the decision?",
       "options": [
         {
           "id": "a",
@@ -62490,7 +65675,7 @@
         },
         {
           "id": "b",
-          "text": "22-metre drop-out to the defending team"
+          "text": "Try line drop-out to the defending team"
         },
         {
           "id": "c",
@@ -62502,12 +65687,19 @@
         }
       ],
       "correctOptionId": "b",
-      "explanation": "Grounding the ball while simultaneously in contact with the touch-in-goal line gives the defending team a 22-metre drop-out.",
+      "explanation": "Grounding the ball while touching the touch-in-goal line makes it dead. As the attackers took the ball into in-goal, play restarts with a try line drop-out.",
       "lawReference": {
         "source": "world-rugby",
         "clause": "21.4"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "try-line-drop-out",
+        "card": null,
+        "detail": "",
+        "clause": "21.4, 12.12a"
+      }
     },
     {
       "id": "q_1357",
@@ -62553,7 +65745,14 @@
         "source": "world-rugby",
         "clause": "21.5"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "lineout",
+        "card": null,
+        "detail": "",
+        "clause": "21.5"
+      }
     },
     {
       "id": "q_1358",
@@ -62737,7 +65936,14 @@
         "source": "world-rugby",
         "clause": "21.8"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": null,
+        "detail": "",
+        "clause": "21.8"
+      }
     },
     {
       "id": "q_1362",
@@ -62829,7 +66035,14 @@
         "source": "world-rugby",
         "clause": "21.10"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "21.10"
+      }
     },
     {
       "id": "q_1364",
@@ -62875,7 +66088,14 @@
         "source": "world-rugby",
         "clause": "21.10"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "sanction",
+        "outcome": "penalty",
+        "card": "possible",
+        "detail": "",
+        "clause": "21.10"
+      }
     },
     {
       "id": "q_1365",
@@ -62921,7 +66141,14 @@
         "source": "world-rugby",
         "clause": "21.11"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "22-drop-out",
+        "card": null,
+        "detail": "Or a scrum where it was kicked: defending team's choice",
+        "clause": "21.11"
+      }
     },
     {
       "id": "q_1366",
@@ -62967,7 +66194,14 @@
         "source": "world-rugby",
         "clause": "21.11"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "22-drop-out",
+        "card": null,
+        "detail": "Or a scrum where it was kicked: defending team's choice",
+        "clause": "21.11"
+      }
     },
     {
       "id": "q_1367",
@@ -63059,7 +66293,14 @@
         "source": "world-rugby",
         "clause": "21.11a"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "22-drop-out",
+        "card": null,
+        "detail": "",
+        "clause": "21.11a"
+      }
     },
     {
       "id": "q_1369",
@@ -63105,7 +66346,14 @@
         "source": "world-rugby",
         "clause": "21.11b"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "Where it was kicked, defending team's put-in",
+        "clause": "21.11b, 19.1"
+      }
     },
     {
       "id": "q_1370",
@@ -63151,7 +66399,14 @@
         "source": "world-rugby",
         "clause": "21.11"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "22-drop-out",
+        "card": null,
+        "detail": "",
+        "clause": "21.11, 12.11a"
+      }
     },
     {
       "id": "q_1371",
@@ -63197,7 +66452,14 @@
         "source": "world-rugby",
         "clause": "21.11"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "22-drop-out",
+        "card": null,
+        "detail": "",
+        "clause": "21.11"
+      }
     },
     {
       "id": "q_1372",
@@ -63381,7 +66643,14 @@
         "source": "world-rugby",
         "clause": "21.13"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "5 metres out, attacking team's put-in",
+        "clause": "21.13, 19.1"
+      }
     },
     {
       "id": "q_1376",
@@ -63519,7 +66788,14 @@
         "source": "world-rugby",
         "clause": "21.15"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "play-on",
+        "outcome": null,
+        "card": null,
+        "detail": "",
+        "clause": "21.15"
+      }
     },
     {
       "id": "q_1379",
@@ -63749,7 +67025,14 @@
         "source": "world-rugby",
         "clause": "21.16"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "try-line-drop-out",
+        "card": null,
+        "detail": "",
+        "clause": "21.16, 12.12a"
+      }
     },
     {
       "id": "q_1384",
@@ -63795,7 +67078,14 @@
         "source": "world-rugby",
         "clause": "21.16"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "5 metres out, attacking team's put-in",
+        "clause": "21.16, 19.1"
+      }
     },
     {
       "id": "q_1385",
@@ -63841,7 +67131,14 @@
         "source": "world-rugby",
         "clause": "21.17"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "5 metres out, attacking team's put-in",
+        "clause": "21.17"
+      }
     },
     {
       "id": "q_1386",
@@ -63887,7 +67184,14 @@
         "source": "world-rugby",
         "clause": "21.17"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "5 m out, in line with where it was grounded",
+        "clause": "21.17"
+      }
     },
     {
       "id": "q_1387",
@@ -63933,7 +67237,14 @@
         "source": "world-rugby",
         "clause": "21.17"
       },
-      "aiGenerated": true
+      "aiGenerated": true,
+      "outcome": {
+        "type": "restart",
+        "outcome": "scrum",
+        "card": null,
+        "detail": "5 metres out, attacking team's put-in",
+        "clause": "21.17"
+      }
     }
   ],
   "articles": []
