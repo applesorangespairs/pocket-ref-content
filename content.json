@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-11-26.1",
-  "publishedAt": "2026-11-26T10:15:26.291Z",
+  "contentVersion": "2026-11-27.1",
+  "publishedAt": "2026-11-27T10:17:35.664Z",
   "minAppVersion": "1.0.0",
   "language": "en",
   "config": {
@@ -25614,7 +25614,7 @@
         "type": "sanction",
         "outcome": "penalty",
         "card": "possible",
-        "detail": "Or where the ball lands: kicking team's choice",
+        "detail": "At the charge, or where the ball lands",
         "clause": "9.25"
       }
     },
@@ -25667,7 +25667,7 @@
         "type": "sanction",
         "outcome": "penalty",
         "card": "possible",
-        "detail": "Or where the ball lands: kicking team's choice",
+        "detail": "At the charge, or where the ball lands",
         "clause": "9.25"
       }
     },
@@ -25720,7 +25720,7 @@
         "type": "sanction",
         "outcome": "penalty",
         "card": "possible",
-        "detail": "Or where the ball lands: kicking team's choice",
+        "detail": "At the charge, or where the ball lands",
         "clause": "9.25"
       }
     },
@@ -25773,7 +25773,7 @@
         "type": "sanction",
         "outcome": "penalty",
         "card": "possible",
-        "detail": "Or 15 m in where it landed: kicking team's choice",
+        "detail": "At the charge, or 15 m in where it landed",
         "clause": "9.25"
       }
     },
@@ -25826,7 +25826,7 @@
         "type": "sanction",
         "outcome": "penalty",
         "card": "possible",
-        "detail": "Or 15 m in, where it went into touch: kicking team's choice",
+        "detail": "At the charge, or 15 m in where it went into touch",
         "clause": "9.25"
       }
     },
@@ -25879,7 +25879,7 @@
         "type": "sanction",
         "outcome": "penalty",
         "card": "possible",
-        "detail": "Or 5 m out from the try line: kicking team's choice",
+        "detail": "At the charge, or 5 m out from the try line",
         "clause": "9.25"
       }
     },
@@ -25932,7 +25932,7 @@
         "type": "sanction",
         "outcome": "penalty",
         "card": "possible",
-        "detail": "Or where the ball lands: kicking team's choice",
+        "detail": "At the charge, or where the ball lands",
         "clause": "9.25"
       }
     },
@@ -62249,7 +62249,7 @@
         "type": "sanction",
         "outcome": "penalty",
         "card": "possible",
-        "detail": "Or where the ball lands: kicking team's choice",
+        "detail": "At the charge, or where the ball lands",
         "clause": "9.25, 20.1"
       }
     },
@@ -62302,7 +62302,7 @@
         "type": "sanction",
         "outcome": "penalty",
         "card": "possible",
-        "detail": "Or where the ball lands: kicking team's choice",
+        "detail": "At the charge, or where the ball lands",
         "clause": "9.25, 20.1"
       }
     },
@@ -62355,7 +62355,7 @@
         "type": "sanction",
         "outcome": "penalty",
         "card": "possible",
-        "detail": "Or 15 m in, where it went into touch: kicking team's choice",
+        "detail": "At the charge, or 15 m in where it went into touch",
         "clause": "9.25, 20.1"
       }
     },
@@ -62408,7 +62408,7 @@
         "type": "sanction",
         "outcome": "penalty",
         "card": "possible",
-        "detail": "Or 15 m in where it landed: kicking team's choice",
+        "detail": "At the charge, or 15 m in where it landed",
         "clause": "9.25, 20.1"
       }
     },
@@ -62461,7 +62461,7 @@
         "type": "sanction",
         "outcome": "penalty",
         "card": "possible",
-        "detail": "Or 5 m out from the try line: kicking team's choice",
+        "detail": "At the charge, or 5 m out from the try line",
         "clause": "9.25, 20.1"
       }
     },
@@ -62514,7 +62514,7 @@
         "type": "sanction",
         "outcome": "penalty",
         "card": "possible",
-        "detail": "Or where the ball lands: kicking team's choice",
+        "detail": "At the charge, or where the ball lands",
         "clause": "9.25, 20.1"
       }
     },
