@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-11-27.1",
-  "publishedAt": "2026-11-27T10:17:35.664Z",
+  "contentVersion": "2026-12-22.1",
+  "publishedAt": "2026-12-22T20:16:39.826Z",
   "minAppVersion": "1.0.0",
   "language": "en",
   "config": {
@@ -42960,7 +42960,7 @@
       "validFrom": "2026-01-01",
       "validUntil": null,
       "difficulty": 2,
-      "stem": "Where is the ball in a maul?",
+      "stem": "For a maul to form, where must the ball be?",
       "options": [
         {
           "id": "a",
