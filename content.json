@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-12-22.1",
-  "publishedAt": "2026-12-22T20:16:39.826Z",
+  "contentVersion": "2026-12-22.2",
+  "publishedAt": "2026-12-22T20:20:53.164Z",
   "minAppVersion": "1.0.0",
   "language": "en",
   "config": {
@@ -64878,7 +64878,7 @@
       "validFrom": "2026-01-01",
       "validUntil": null,
       "difficulty": 1,
-      "stem": "A player holding the ball touches the ground in in-goal with it. Has the ball been grounded?",
+      "stem": "A player holding the ball touches it on the ground in the in-goal area. Has the ball been grounded?",
       "options": [
         {
           "id": "a",
@@ -64898,7 +64898,7 @@
         }
       ],
       "correctOptionId": "a",
-      "explanation": "The ball can be grounded by holding it and touching the ground with it.",
+      "explanation": "A player holding the ball only has to touch the ground with it. Downward pressure is needed only when the ball isn't being held, such as a loose ball on the ground.",
       "lawReference": {
         "source": "world-rugby",
         "clause": "21.1a"
