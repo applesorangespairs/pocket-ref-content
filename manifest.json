@@ -5,5 +5,9 @@
   "minAppVersion": "1.0.0",
   "file": "content.json",
   "bytes": 1771972,
-  "sha256": "c9718d2307bd771ba50f11f875c5d257051d8ce08f52d35829b7bb83c305228e"
+  "sha256": "c9718d2307bd771ba50f11f875c5d257051d8ce08f52d35829b7bb83c305228e",
+  "latestAppVersion": {
+    "ios": "1.0.1",
+    "android": "1.0.0"
+  }
 }
